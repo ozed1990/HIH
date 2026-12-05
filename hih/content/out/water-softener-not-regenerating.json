@@ -1,0 +1,72 @@
+{
+  "blog_handle": "maintenance",
+  "blog_title": "Home Maintenance",
+  "article": {
+    "title": "Water Softener Not Regenerating? How to Troubleshoot It",
+    "handle": "water-softener-not-regenerating",
+    "summary": "Water softener not regenerating? Test a manual cycle, reset the clock, check settings, salt, injector and drain line, then listen for the motor.",
+    "tags": [
+      "Beginner",
+      "Home Maintenance",
+      "Water",
+      "Troubleshooting"
+    ],
+    "body": "<p class=\"guide-intro\">Regeneration is the cycle that washes hardness off the resin with brine, usually at night. If it stops, hard water comes back within days. This guide shows how to tell whether yours is regenerating and how to find the cause, from a reset clock to a worn motor. Use your manual for model-specific buttons.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> unplug the softener and put it in bypass before you open the valve head or remove the injector cap, and release pressure the way your manual shows. Don't open the control head's electrical cover.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Run a manual regeneration and watch</h3><p>Start a manual or immediate regeneration with the button or dial your manual shows. A working softener makes the motor click or hum as it moves between cycles, sends water to the drain, and lowers the water level in the brine tank during the brine draw.</p><p><strong>Done right:</strong> you know whether the cycle starts, whether water reaches the drain, and whether the brine level drops.</p></li>\n<li><h3>Check power and reset the clock</h3><p>Make sure the softener is plugged in, the outlet works and the display is on. A power outage often resets the clock, so the softener regenerates at the wrong hour or skips it. Set the time of day again.</p><p><strong>Done right:</strong> the display is on and shows the correct time.</p></li>\n<li><h3>Check the regeneration settings</h3><p>Look up the regeneration time, hardness and schedule in your manual. Regeneration is usually set for the middle of the night, when no one uses water. If the hardness is set too low or the days between cycles too high, it rarely regenerates. On a metered softener, run a cold tap and check that the display shows water flowing.</p><p><strong>Done right:</strong> the settings match a recent water test, and a metered unit counts water when a tap runs.</p></li>\n<li><h3>Check the salt and brine tank</h3><p>The softener can't make brine without salt in contact with water. Keep the tank at least one-third full, and push a broom handle through the salt to find a salt bridge or mush at the bottom. Our <a href=\"/blogs/maintenance/water-softener-not-using-salt\">water softener not using salt guide</a> covers both fixes.</p><p><strong>Done right:</strong> there's enough salt, and the handle reaches the bottom of the tank.</p></li>\n<li><h3>Clean the injector and screen</h3><p>If the cycle runs but the brine level never drops, the injector (venturi) is probably clogged. With the softener in bypass and pressure released, remove the injector cap, rinse the screen and nozzle in warm water, put a little silicone grease on the O-rings and reassemble.</p><p><strong>Done right:</strong> on the next manual regeneration, the brine tank's water level drops.</p></li>\n<li><h3>Check the drain and brine lines</h3><p>Follow the drain line from the valve head to the drain. It must not be kinked, crushed, frozen or clogged at the end. Then check that the small brine line between the valve and the brine tank is firmly connected and not kinked.</p><p><strong>Done right:</strong> both lines run free, and water flows from the drain line during regeneration.</p></li>\n<li><h3>Listen for the motor</h3><p>Start another manual regeneration and listen at the valve head. If the display shows a regeneration but you hear no motor and no water moves, the motor, timer or control valve has likely failed. Note the model number on the valve head before you call for service.</p><p><strong>Done right:</strong> you hear the motor move through the cycles, or you know the control head needs service.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a water treatment technician if:</strong> the motor is silent during a manual regeneration, the cycle stops partway or never ends, water keeps running to the drain, the control valve leaks, or the softener is 10 to 15 years old and the water stays hard.</p></aside>\n<h2>FAQ</h2>\n<h3>How do I know if my water softener is regenerating?</h3><p>Start a manual regeneration. You should hear the motor change cycles, water should run to the drain, and the brine tank&#x27;s water level should drop during the brine draw.</p>\n<h3>How long does a water softener regeneration take?</h3><p>Usually 1 to 2 hours, depending on the model and settings. Check your manual for the cycle times on yours.</p>\n<h3>Can I use water while my softener regenerates?</h3><p>You can, but water used during regeneration usually bypasses the resin and comes out hard. That&#x27;s why regeneration is normally set for the middle of the night.</p>\n<h3>How often should a water softener regenerate?</h3><p>It depends on your water hardness, how much water you use and the size of the softener. Many regenerate every few days; metered models regenerate when they&#x27;ve treated a set amount of water.</p>\n<h3>Why did my softener stop regenerating after a power outage?</h3><p>Many timer-based softeners lose the time of day in an outage and then regenerate at the wrong hour or not at all. Reset the clock, and check that the settings are still correct.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–90 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$25"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Flashlight\", \"Broom handle or long wooden dowel\", \"Bucket\", \"Water hardness test strips\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Water softener salt (pellets or crystals)\", \"Silicone grease (for injector O-rings)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=Frg103lNZyc"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "If your water softener isn't regenerating, start a manual regeneration and check that the motor runs, water flows to the drain and the brine level drops. Reset the clock after power outages, check the settings and salt, clean the injector screen and drain line. A silent motor means the control head needs service."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Water softener not regenerating? Test a manual cycle, reset the clock, check settings, salt, injector and drain line, then listen for the motor."
+    }
+  ],
+  "media": [],
+  "hero_slot": "water-softener-not-regenerating-hero"
+}

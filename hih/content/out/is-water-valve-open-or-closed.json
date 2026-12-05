@@ -1,0 +1,78 @@
+{
+  "blog_handle": "plumbing",
+  "blog_title": "Plumbing Basics",
+  "article": {
+    "title": "Is a Water Valve Open or Closed? How to Tell Every Type",
+    "handle": "is-water-valve-open-or-closed",
+    "summary": "Lever parallel to the pipe means open. Learn to read ball valves, gate valves and fixture stops, and confirm a valve is closed before you start a repair.",
+    "tags": [
+      "Beginner",
+      "Plumbing",
+      "Valves",
+      "Under 15 minutes"
+    ],
+    "body": "<p class=\"guide-intro\">Before any plumbing repair, you need to know whether the water is really off. Some valves show it at a glance; others look exactly the same open or closed. This guide covers the valves in a typical U.S. home: lever ball valves, round-handle gate valves, and the small stop valves under sinks and toilets.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn old valves gently by hand. If a valve won't move, don't force it with a long wrench or pipe: old gate valves and stops can snap or start leaking at the stem.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Identify the valve type</h3><figure><img src=\"hih-media://is-water-valve-open-or-closed-step-1\" alt=\"Diagram of a ball valve with its lever parallel to the pipe (open) and across the pipe (closed), next to a round-handle gate valve\" width=\"1200\" height=\"900\" loading=\"lazy\"><figcaption>Ball valve: lever along the pipe is open, across the pipe is closed. A gate valve looks the same either way.</figcaption></figure><p>Look at the handle. A flat lever is usually a <strong>ball valve</strong>, which needs only a quarter turn. A round wheel handle is a <strong>gate valve</strong>, which takes several turns. The small valves under sinks and toilets are <strong>stop valves</strong>: an oval handle usually means a multi-turn stop, and a small lever means a quarter-turn stop.</p><p><strong>Done right:</strong> you know whether your valve is a quarter-turn or a multi-turn type.</p></li>\n<li><h3>Read a ball valve by the lever</h3><p>On a ball valve, the lever shows the position of the ball inside. If the lever runs along the pipe, the valve is open. If it crosses the pipe at a right angle, it's closed. Don't rely on which way to turn it; go by where the lever ends up.</p><p><strong>Done right:</strong> the lever sits fully parallel (open) or fully across (closed), not in between.</p></li>\n<li><h3>Test a gate valve by turning it</h3><p>A gate valve's wheel looks the same whether the valve is open or closed, so you have to turn it to know. Turn the wheel clockwise gently until it stops: that's closed. Turn it counterclockwise until it stops: that's fully open. When you open a gate valve, back it off about a quarter turn from the stop so it's less likely to stick.</p><p><strong>Done right:</strong> you felt the wheel stop, so you know which end of its travel it's at.</p></li>\n<li><h3>Read the stop valves under sinks and toilets</h3><p>An oval-handle stop closes clockwise, usually in several turns. A quarter-turn stop works like a small ball valve: handle in line with the outlet is open, across it is closed. Turn the handle until it stops, without forcing it.</p><p><strong>Done right:</strong> the stop turns smoothly and stops firmly at the end of its travel.</p></li>\n<li><h3>Confirm with a faucet</h3><p>After closing a valve, open a faucet it feeds (for the main shut-off, use one on the lowest floor). A short burst followed by nothing means the valve is closed. A steady flow, even a weak one, means it's still open or isn't sealing.</p><p><strong>Done right:</strong> the faucet runs dry within a few seconds.</p></li>\n<li><h3>Check for drips and open it again slowly</h3><p>Look at the valve stem with a flashlight and wipe it dry. A small drip at the stem of a multi-turn valve often stops if you snug the packing nut under the handle about an eighth of a turn. When the work is done, open the valve slowly to avoid a bang in the pipes, then close the faucet.</p><p><strong>Done right:</strong> the valve is fully open again, with no drips at the stem.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed plumber if:</strong> a valve won't turn by hand, it won't stop the water when fully closed, the stem keeps leaking after you snug the packing nut, or you need the main shut-off and it fails. Your water utility can usually shut off water at the street in an emergency.</p></aside>\n<h2>FAQ</h2>\n<h3>Is a water valve open when the handle is parallel to the pipe?</h3><p>Yes, for a ball valve. A lever that runs along the pipe means open, and a lever across the pipe means closed. Gate valves don&#x27;t show their position this way.</p>\n<h3>Which way do you turn a water valve to shut it off?</h3><p>Clockwise for gate valves and multi-turn stops (righty-tighty). For a ball valve, turn the lever a quarter turn until it crosses the pipe.</p>\n<h3>How can I tell if a gate valve is open?</h3><p>You can&#x27;t by looking. Turn the wheel gently: if it turns clockwise several times before stopping, it was open. If it won&#x27;t turn clockwise at all, it&#x27;s already closed.</p>\n<h3>Why is water still coming out after I closed the valve?</h3><p>A little water draining from the pipes is normal. Steady flow means the valve isn&#x27;t sealing, which is common on old gate valves. Use the next valve upstream or the main shut-off, and consider replacing it.</p>\n<h3>Should a gate valve be left fully open?</h3><p>Open it fully, then back it off about a quarter turn. That keeps it from sticking in the open position.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "5–15 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Flashlight\", \"Rag or towel\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=gBPwhDOBnbI"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "On a ball valve, a lever parallel to the pipe means open and a lever across the pipe means closed. Gate valves and multi-turn stops look the same either way, so turn the handle gently clockwise: if it stops right away, it's closed. Always confirm by opening a faucet the valve feeds."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Lever parallel to the pipe means open. Learn to read ball valves, gate valves and fixture stops, and confirm a valve is closed before you start a repair."
+    }
+  ],
+  "media": [
+    {
+      "stem": "is-water-valve-open-or-closed-step-1",
+      "alt": "Diagram of a ball valve with its lever parallel to the pipe (open) and across the pipe (closed), next to a round-handle gate valve",
+      "caption": "Ball valve: lever along the pipe is open, across the pipe is closed. A gate valve looks the same either way."
+    }
+  ],
+  "hero_slot": "is-water-valve-open-or-closed-hero"
+}

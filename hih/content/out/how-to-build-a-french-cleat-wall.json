@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To build a French cleat wall, rip 3/4 in plywood into strips with a 45° bevel. Mark the studs and a level start line, and screw the wall cleats into the studs with the bevel facing up and toward the wall. Build tool holders with matching cleats, then hang them anywhere on the wall."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Build a French cleat wall that holds tools you can rearrange anytime: rip 45-degree cleats from plywood, screw them into studs and make matching holders."
     }
   ],
   "media": [],

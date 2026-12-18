@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To weatherstrip a door, find the drafts with a candle or by looking for daylight, identify your strip type, and remove the old strip. Install new weatherstrip on the head first, then the sides, seal the bottom with a sweep or threshold gasket, and check that the door still closes and latches easily."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop drafts around an exterior door: find the leaks, replace kerf-in weatherstripping or add new seals, and adjust the sweep for a tight close."
     }
   ],
   "media": [

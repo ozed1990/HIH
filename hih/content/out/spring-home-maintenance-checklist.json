@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "A spring home maintenance checklist covers inspecting the roof from the ground, cleaning gutters and checking drainage, looking for foundation cracks and basement moisture, servicing the AC, testing outdoor faucets and irrigation, checking the deck, windows and screens, and looking in the attic and testing alarms."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Check your home after winter with this spring checklist: roof, gutters, foundation, AC, outdoor water, deck, windows, attic and safety alarms."
     }
   ],
   "media": [],

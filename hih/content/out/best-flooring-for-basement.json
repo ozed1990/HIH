@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "The best flooring for most basements is luxury vinyl plank or tile, because it is waterproof and handles some moisture. Test the slab for moisture and flatness first. Engineered wood and carpet tiles can work in dry basements; avoid solid hardwood and laminate in damp ones."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Choose the right basement flooring: test for moisture, check flatness, compare vinyl plank, tile, carpet tile and laminate, and plan the subfloor."
     }
   ],
   "media": [],

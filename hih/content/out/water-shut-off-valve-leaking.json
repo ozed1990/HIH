@@ -1,0 +1,72 @@
+{
+  "blog_handle": "plumbing",
+  "blog_title": "Plumbing Basics",
+  "article": {
+    "title": "Water Shut-Off Valve Leaking? How to Fix It",
+    "handle": "water-shut-off-valve-leaking",
+    "summary": "Fix a leaking water shut-off valve: tighten the packing nut, repack the stem, or tighten the compression nut, and know when the valve must be replaced.",
+    "tags": [
+      "Beginner",
+      "Plumbing",
+      "Valves",
+      "Repair"
+    ],
+    "body": "<p class=\"guide-intro\">A shut-off valve usually leaks in one of three places: around the stem under the handle, at the nut where it joins the pipe or supply line, or through the valve body. Where it leaks tells you the fix. This guide covers the main shut-off and the small stop valves under sinks and toilets.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> keep a towel and bucket under the valve, and know where the next valve upstream is, usually the main shut-off. Hold the valve body with one wrench while you turn a nut with the other, so you don't twist the pipe.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Find where it&#x27;s leaking</h3><p>Dry the valve completely with a towel, then watch it with a flashlight. A drip that forms around the stem, just under the handle, is a <strong>packing leak</strong>. A drip at a nut where the valve meets the pipe or the supply line is a <strong>connection leak</strong>. Water seeping from a crack or the body itself means the valve has to be replaced.</p><p><strong>Done right:</strong> you know whether the leak is at the stem, a connection or the body.</p></li>\n<li><h3>Tighten the packing nut</h3><p>For a stem leak on a multi-turn valve, open the valve fully, then turn the packing nut (the nut right under the handle) clockwise about one-eighth of a turn while holding the handle still. Dry it and check again after a few minutes. Don't overtighten: the handle should still turn by hand.</p><p><strong>Done right:</strong> the stem stays dry and the handle still turns smoothly.</p></li>\n<li><h3>Repack the stem if it still drips</h3><p>Shut off the water upstream and open a faucet to relieve pressure. Remove the handle screw and handle, unscrew the packing nut, and pull out the old packing. Wrap graphite packing string clockwise around the stem two or three times, or slide on a new packing washer, then put the nut and handle back.</p><p><strong>Done right:</strong> with the water back on, the stem is dry in both the open and closed positions.</p></li>\n<li><h3>Tighten a leaking compression nut</h3><p>Many stop valves connect to copper pipe with a compression nut and brass ring (ferrule). Hold the valve body with one wrench and turn the compression nut a quarter turn clockwise with the other. For a leak at the supply line nut on top of the stop, snug that nut the same way.</p><p><strong>Done right:</strong> the connection stays dry after you dry it and wait 10 minutes.</p></li>\n<li><h3>Replace the valve if it won&#x27;t seal</h3><p>If the body leaks, the stem keeps leaking, or the valve won't stop the water when it's closed, replace it. Under a sink or toilet, a quarter-turn compression stop costs about $10–$25 and fits over the old ferrule if it's in good shape; match the inlet size (often 1/2 in) and outlet size (often 3/8 in). The main shut-off is usually soldered or threaded, so that one is a job for a plumber.</p><p><strong>Done right:</strong> the new valve is in, the water is back on, and nothing drips.</p></li>\n<li><h3>Exercise valves once a year</h3><p>Valves that sit untouched for years stick and start leaking the day you finally need them. Once a year, turn each shut-off closed and open again slowly, then check the stem for drips.</p><p><strong>Done right:</strong> every valve in the house turns by hand and stays dry.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed plumber if:</strong> the main shut-off leaks from its body or connections, a valve is soldered in place, the pipe is corroded or galvanized steel, or tightening a nut makes the leak worse. If the main shut-off won't stop a serious leak, shut the water off at the meter.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is my water shut-off valve leaking?</h3><p>Usually because the packing around the stem has dried out or worn, especially after the valve is turned for the first time in years. Leaks at the nuts come from loose or worn compression fittings.</p>\n<h3>Can you fix a leaking shut-off valve without turning off the water?</h3><p>Often, yes: snugging the packing nut or a compression nut can be done with the water on. Repacking the stem or replacing the valve needs the water off upstream.</p>\n<h3>Is a leaking shut-off valve an emergency?</h3><p>A slow drip at the stem isn&#x27;t, but put a container under it and fix it soon, since it can rot cabinets and floors. A leak from the valve body or a steady stream is urgent: shut off the water upstream.</p>\n<h3>How much does it cost to replace a shut-off valve?</h3><p>A quarter-turn stop valve under a sink or toilet costs about $10–$25 if you replace it yourself. Replacing a main shut-off usually means hiring a plumber.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "15–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$25"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Two adjustable wrenches\", \"Flashlight\", \"Towel and small bucket\", \"Screwdriver\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Graphite packing string or packing washer\", \"Replacement quarter-turn stop valve (if needed)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=BXk4SjhEY1M"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "If a shut-off valve leaks around the stem, open it fully and tighten the packing nut under the handle about one-eighth of a turn. If it still drips, shut off the water upstream and repack the stem. Tighten a leaking compression nut a quarter turn, and replace any valve whose body leaks."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix a leaking water shut-off valve: tighten the packing nut, repack the stem, or tighten the compression nut, and know when the valve must be replaced."
+    }
+  ],
+  "media": [],
+  "hero_slot": "water-shut-off-valve-leaking-hero"
+}

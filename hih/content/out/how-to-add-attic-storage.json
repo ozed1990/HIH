@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To add attic storage, measure the joists and confirm the framing is meant for storage; ask a pro if trusses cross the space. Build a small platform near the hatch, raised on storage supports above the insulation so it isn't crushed, and screw down plywood panels. Store light items and keep a clear path."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Add a safe attic storage platform: check the joists, keep insulation at full depth with raised supports, screw down plywood and keep the load light."
     }
   ],
   "media": [],

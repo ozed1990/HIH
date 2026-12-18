@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "A fall home maintenance checklist covers cleaning gutters and downspouts, servicing the heating system, winterizing outdoor faucets and hoses, sealing drafts around doors and windows, testing smoke and carbon monoxide alarms, having the chimney checked, and putting the yard to bed. Most homes need one or two weekends."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Get your home ready for winter with this fall checklist: gutters, heating, outdoor faucets, drafts, safety alarms, chimney, yard and more."
     }
   ],
   "media": [],

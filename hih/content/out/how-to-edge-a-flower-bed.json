@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To edge a flower bed, mark the line with a hose or string, then cut a straight vertical edge about 4 in deep on the lawn side with a half-moon edger. Bevel the soil on the bed side, remove the loose sod, add mulch, and recut the edge two or three times a season."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Cut a crisp, natural edge between lawn and flower bed with a spade: mark the line, cut a vertical edge, bevel the bed side, then mulch and maintain."
     }
   ],
   "media": [],

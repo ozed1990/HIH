@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To find a stud without a stud finder, start at an outlet or switch, since boxes are usually mounted on a stud, then measure 16 in on center. Slide a strong magnet to find drywall screws, check trim nails, and confirm with a small test nail in a spot that will be hidden."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Find wall studs with no stud finder: use outlets, trim nails, measuring and a magnet, then confirm with a hidden test nail before you hang anything."
     }
   ],
   "media": [

@@ -52,13 +52,19 @@
       "namespace": "guide",
       "key": "video_url",
       "type": "url",
-      "value": "https://www.youtube.com/watch?v=wqJ_Vv9w4_o"
+      "value": "https://www.youtube.com/watch?v=dE4SHSlPGs8"
     },
     {
       "namespace": "guide",
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To maintain a water softener, check the salt level monthly and keep the tank at least one-third full with salt made for water softeners. Break up any salt bridge with a broom handle, clean the brine tank once a year, run a resin cleaner every 3 to 12 months, and test your water hardness."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Water softener maintenance made simple: add the right salt, break salt bridges, clean the brine tank and resin, check the injector and test hardness."
     }
   ],
   "media": [],

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To recaulk a bathtub, cut and scrape out all the old caulk, kill any mold, and let the joint dry completely. Tape both sides of the joint, run one continuous bead of 100% silicone, smooth it, and pull the tape while it's wet. Wait 24 hours before using the tub."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Remove old caulk, prep the joint, and lay a clean, watertight silicone bead around your tub, using painter's tape for perfectly straight lines."
     }
   ],
   "media": [

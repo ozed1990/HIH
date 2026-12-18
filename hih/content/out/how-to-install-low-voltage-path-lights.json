@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install low-voltage path lights, plan the layout and keep the total wattage under 80% of the transformer's rating. Call 811 before you dig, mount the transformer near a GFCI outlet, run the cable and connect the fixtures. Test at dusk, then bury the cable and set the timer."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Light a walkway safely with a plug-in low-voltage system: plan the layout, size the transformer, connect fixtures, test at dusk, then bury the cable."
     }
   ],
   "media": [

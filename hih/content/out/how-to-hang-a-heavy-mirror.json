@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To hang a heavy mirror, weigh it, then mark the height so its center sits about 57–60 in from the floor. Screw a French cleat into studs, or into heavy-duty anchors rated well above the mirror's weight, attach the matching cleat to the mirror, then hang it and check level."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Hang a heavy mirror securely: weigh it, find studs or choose rated anchors, use a French cleat or two hooks, and set it level at the right height."
     }
   ],
   "media": [],

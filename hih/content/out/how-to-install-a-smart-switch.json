@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a smart switch, first check that the box has a neutral wire, since most smart switches need one. Turn off the breaker and confirm it, identify the line and load wires, and connect the switch's wires as its instructions show. Mount it, restore power and set it up in the app."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install a Wi-Fi smart switch on an existing single-pole switch: check for a neutral, kill the power, identify line and load, wire it and set up the app."
     }
   ],
   "media": [],

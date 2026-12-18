@@ -58,6 +58,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "Test smoke alarms monthly by holding the test button until the alarm sounds. Check the date on the back and replace any alarm older than 10 years. You need one in every bedroom, outside each sleeping area and on every level. Replace batteries yearly unless the alarm has a sealed 10-year battery."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Make sure your smoke alarms will wake you: where they belong, how to test them monthly, when to change batteries, and how to tell when an alarm is too old."
     }
   ],
   "media": [

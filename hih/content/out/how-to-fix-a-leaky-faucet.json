@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix a leaky single-handle faucet, identify the faucet brand and cartridge, shut off the water and plug the drain. Remove the handle and cap, pull out the old cartridge (a puller helps if it's stuck), and install an exact replacement in the same direction. Turn the water on slowly and test."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop a dripping single-handle faucet: identify the cartridge, shut off the water, remove the handle, swap the cartridge in the right position and test."
     }
   ],
   "media": [],

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a bathroom vanity, measure the space and plumbing before you buy, shut off the water and disconnect the drain and supply lines. Remove the old top and cabinet, set and level the new cabinet, and install the faucet and top. Reconnect the plumbing, test for leaks and caulk."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a bathroom vanity yourself: measure plumbing, shut off water, remove the old unit, level and secure the new cabinet, then reconnect and seal."
     }
   ],
   "media": [],

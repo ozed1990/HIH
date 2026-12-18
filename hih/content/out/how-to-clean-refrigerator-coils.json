@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To clean refrigerator coils, unplug the refrigerator and find the coils, either behind the bottom grille or on the back. Brush the dust loose with a coil brush, vacuum it up, then replace the grille and plug the fridge back in. Do this every 6–12 months, more often with pets."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Clean your refrigerator's condenser coils so it runs cooler and uses less energy: unplug it, find the coils, brush and vacuum the dust, then test."
     }
   ],
   "media": [],

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix a sliding door that sticks, vacuum and scrub the track, straighten any dents with pliers, and spray silicone lubricant (not grease) on the track. If it still drags, turn the roller adjustment screws at the bottom of the door to raise it, then check that the lock and latch line up."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Make a sliding patio door glide again: clean and straighten the track, lubricate it with silicone, and raise the rollers with their adjustment screws."
     }
   ],
   "media": [],

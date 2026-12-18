@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a smart lock, check that your door's thickness and backset fit the lock, and that the deadbolt throws freely without pushing. Remove the old deadbolt, install the new bolt and both halves of the lock, add the batteries, then set it up in the app and test it with the door open."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install a smart deadbolt on your existing door: check the bore and backset, make sure the bolt throws freely, mount both halves and set up codes."
     }
   ],
   "media": [],

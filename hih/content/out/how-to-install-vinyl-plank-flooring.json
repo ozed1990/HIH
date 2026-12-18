@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install vinyl plank flooring, prep a flat, clean subfloor, undercut the door jambs, and plan the layout so both walls get wide boards. Click rows together with staggered seams and a 1/4 in expansion gap at the walls, then fit the last row, add transitions and reinstall the trim."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install click-lock luxury vinyl plank (LVP) flooring: prep a flat subfloor, plan the layout, stagger seams, and leave the right expansion gap."
     }
   ],
   "media": [

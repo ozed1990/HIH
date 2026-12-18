@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To reset a tripped breaker, turn off what's on the dead circuit, find the breaker sitting in the middle position, and push it fully off, then back on. If power doesn't return, check for a tripped GFCI outlet. If it trips again with nothing plugged in, stop and call an electrician."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Lost power in part of the house? Find the tripped breaker, reset it the right way, find the overload, and know when repeated trips need an electrician."
     }
   ],
   "media": [

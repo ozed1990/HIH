@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a light fixture, turn off the breaker and confirm it with a tester. Note and disconnect the wiring, check that the box is secure and the wire insulation is intact, and install the new mounting bracket. Connect ground, white to white and black to black, then mount the fixture and test."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a ceiling or wall light on an existing box: kill and verify the power, check the box and wiring, connect the new fixture and mount it securely."
     }
   ],
   "media": [],

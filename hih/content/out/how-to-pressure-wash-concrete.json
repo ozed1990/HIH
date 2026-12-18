@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To pressure wash concrete, clear the area, pretreat oil and grease stains with a concrete cleaner, and use a 15° or 25° nozzle or a surface cleaner. Keep the tip 8–12 in from the surface and wash in overlapping passes, then rinse everything and let the concrete dry."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Pressure wash concrete without etching it: pick the right nozzle or surface cleaner, pretreat stains, work in overlapping passes and rinse downhill."
     }
   ],
   "media": [],

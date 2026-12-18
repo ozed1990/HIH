@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To change an HVAC air filter, turn the system off, find the filter slot at the furnace or return grille, and read the size printed on the old filter. Slide the new filter in with the airflow arrow pointing toward the furnace, write the date on it, and restart the system."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Change your furnace or AC filter the right way: find the slot, match the size, point the airflow arrow correctly, and know how often to swap it."
     }
   ],
   "media": [

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a damaged vinyl plank, let a matching spare acclimate for 48 hours. Near a wall, unclick the rows back to the damaged plank and swap it. In the middle of a room, cut the damaged plank out, trim the new plank's locking tongue, and glue it in place."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a scratched or chipped vinyl plank without redoing the floor: unclick it from the nearest wall, or cut it out in the middle and glue in a new one."
     }
   ],
   "media": [],

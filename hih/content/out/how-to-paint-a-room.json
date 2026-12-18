@@ -58,6 +58,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To paint a room, measure the walls to buy enough paint, then clear the room, patch, sand and clean the walls. Tape and prime where needed, cut in the edges with a brush, and roll the walls in small sections. Apply a second coat after the first one dries. Most rooms take one day."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Paint a room with clean edges and even coverage: buy the right amount, prep the walls, cut in, roll in sections, and finish with a smooth second coat."
     }
   ],
   "media": [

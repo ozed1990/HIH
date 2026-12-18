@@ -1,0 +1,72 @@
+{
+  "blog_handle": "plumbing",
+  "blog_title": "Plumbing Basics",
+  "article": {
+    "title": "How to Turn Off Water at the Meter (Curb Stop)",
+    "handle": "how-to-turn-off-water-at-the-meter",
+    "summary": "Shut off water at the meter box in an emergency: open the lid, find the customer valve, turn it a quarter turn with a meter key, and confirm at a faucet.",
+    "tags": [
+      "Beginner",
+      "Plumbing",
+      "Emergency",
+      "Under 15 minutes"
+    ],
+    "body": "<p class=\"guide-intro\">When a pipe bursts and the main shut-off inside the house won't work, the valve at the water meter is your backup. This guide shows how to find the meter box, tell your valve from the utility's, and shut it off safely. Do this once in calm weather so you're ready in an emergency.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> wear gloves and look before you reach into a meter box: spiders, wasps and snakes like them. Don't force a stuck valve or break a utility seal or lock. Some utilities allow only their own staff to operate the curb stop; call yours if you're not sure.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Find the meter box</h3><p>On most city water, the meter sits in a buried box near the street or the front property line, under a concrete, plastic or cast-iron lid marked WATER. In cold climates, the meter is often inside the basement where the main line enters, with the curb stop in a narrow pipe-like box in the yard. Your water bill or utility website usually shows the location.</p><p><strong>Done right:</strong> you've found the meter lid (or the indoor meter) and the curb stop box.</p></li>\n<li><h3>Open the lid</h3><p>Many lids lock with a pentagon or slotted fastener that needs a meter box key. Unlock it, then lift the lid with the key or a large flat screwdriver in the slot. Set it aside face up, and clear out soil or water so you can see the valves.</p><p><strong>Done right:</strong> the lid is off and you can see the meter dial.</p></li>\n<li><h3>Identify the right valve</h3><p>Look on both sides of the meter. The valve on the <strong>street side</strong> belongs to the utility. Some meters also have a <strong>customer valve</strong> on the house side, often with a small handle or a flat tab. Use the customer valve if you have one. If there's only the street-side valve, check your utility's rules before you turn it.</p><p><strong>Done right:</strong> you know which valve you're allowed to use.</p></li>\n<li><h3>Turn the valve a quarter turn</h3><p>Fit the notched end of the meter key over the valve's tab or the adjustable wrench onto its handle. Turn it a quarter turn clockwise until the tab sits <strong>across</strong> the pipe. Most meter valves are quarter-turn ball or plug valves, so there's nothing to crank. If it barely moves, stop rather than bend the key.</p><p><strong>Done right:</strong> the tab or handle sits at a right angle to the pipe.</p></li>\n<li><h3>Confirm the water is off</h3><p>Open a faucet inside, on the lowest floor. It should run for a few seconds and stop. You can also watch the meter's small flow indicator (often a triangle or star): when the water is off, it stops spinning.</p><p><strong>Done right:</strong> the faucet runs dry and the flow indicator stands still.</p></li>\n<li><h3>Turn the water back on slowly</h3><p>When the repair is done, close the indoor faucets except one, then turn the valve back a quarter turn until the tab is <strong>in line</strong> with the pipe. Open it slowly to avoid a water hammer bang. Let the open faucet run until it flows smoothly without spitting air, then close it and replace the lid.</p><p><strong>Done right:</strong> water flows normally, the faucet has stopped spitting air, and the lid is locked back on.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call your water utility if:</strong> the valve won't turn, the tab is broken off, the box is flooded and you can't see the valves, or the meter or the line on the street side is leaking. Leaks on the house side of the meter are usually the owner's responsibility, so call a licensed plumber for those.</p></aside>\n<h2>FAQ</h2>\n<h3>Can I turn off my own water at the meter?</h3><p>Usually yes, using the customer valve on the house side of the meter. Some utilities don&#x27;t allow homeowners to operate the street-side curb stop, so check your utility&#x27;s rules or call them.</p>\n<h3>Which way do you turn a water meter valve to shut it off?</h3><p>Turn it a quarter turn clockwise until the tab sits across the pipe. In line with the pipe means open; across the pipe means closed.</p>\n<h3>What tool do I need to turn off water at the meter?</h3><p>A water meter key, also called a curb key: a long T-shaped steel tool with a notched end. Many lids also need a meter box key to unlock them. Both are sold at hardware stores.</p>\n<h3>Should I turn off water at the meter when I go on vacation?</h3><p>Many people close the main shut-off inside the house instead, which is easier and protects the house the same way. Use the meter valve only if your indoor valve doesn&#x27;t work.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "10–20 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$25"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Water meter key (curb key)\", \"Meter box lid key or large flat screwdriver\", \"Flashlight\", \"Work gloves\", \"Adjustable wrench\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=jsHCSaQ3hFo"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Open the meter box lid near the street, then find the valve on the house side of the meter if there is one. Fit a water meter key over the valve tab and turn it a quarter turn clockwise until the tab sits across the pipe. Open a faucet inside to confirm the water is off."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Shut off water at the meter box in an emergency: open the lid, find the customer valve, turn it a quarter turn with a meter key, and confirm at a faucet."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-turn-off-water-at-the-meter-hero"
+}

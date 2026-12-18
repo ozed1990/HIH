@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a P-trap, measure the drain size (1-1/4 in for bathroom sinks, 1-1/2 in for kitchen sinks), put a bucket underneath, and loosen the slip nuts to remove the old trap. Dry-fit the new trap, hand-tighten the slip nuts plus a quarter turn, and run water to check for leaks."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a leaky or cracked sink P-trap in under an hour: measure the size, take the old trap apart, assemble the new one and seal the slip joints."
     }
   ],
   "media": [],

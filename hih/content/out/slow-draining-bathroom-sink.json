@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix a slow-draining bathroom sink, remove the pop-up stopper, clean the hair and gunk off it, and pull hair from the drain with a plastic drain-cleaning tool. If it's still slow, put a bucket under the P-trap and clean it out, then reinstall the stopper and test the drain."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Most slow bathroom sinks are clogged at the pop-up stopper. Pull it, clean out the hair, clear the trap if needed, and get your sink draining fast again."
     }
   ],
   "media": [

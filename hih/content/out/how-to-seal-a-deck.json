@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To seal a deck, sprinkle water on it: if it soaks in, it needs sealing. Make repairs, clean the wood with deck cleaner, brighten it and let it dry for 48 hours. Apply one thin coat in dry weather between 50°F and 90°F, wipe off the excess, and let it cure."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Clean, brighten and seal a wood deck so it repels water: test the old finish, wash gently, let it dry, and apply thin coats in the right weather."
     }
   ],
   "media": [],

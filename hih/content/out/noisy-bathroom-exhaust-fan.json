@@ -1,0 +1,72 @@
+{
+  "blog_handle": "bathroom",
+  "blog_title": "Bathroom Fixes",
+  "article": {
+    "title": "How to Fix a Noisy Bathroom Exhaust Fan",
+    "handle": "noisy-bathroom-exhaust-fan",
+    "summary": "Stop a loud bathroom fan: clean the blower, tighten loose parts, oil or replace a worn motor, free the damper, and fix a rattling duct or vent cap.",
+    "tags": [
+      "Beginner",
+      "Bathroom",
+      "Repair",
+      "Under 1 hour"
+    ],
+    "body": "<p class=\"guide-intro\">Most bathroom fans get louder over time because dust unbalances the blower, a screw works loose, or the motor bearings wear. The kind of noise points to the cause: rattling usually means something loose, grinding or squealing means the motor, and flapping or whistling means the damper or duct.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn off the fan's breaker and check with a non-contact voltage tester before you remove the grille or touch the blower. Work from a stable ladder.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Listen to the noise</h3><p>Run the fan and note the sound. <strong>Rattle or vibration</strong>: loose grille, motor plate or housing. <strong>Grinding, squealing or humming</strong>: worn motor bearings. <strong>Ticking</strong>: the blower wheel rubbing the housing. <strong>Flapping or whistling</strong>: the damper or the outside vent cap.</p><p><strong>Done right:</strong> you know which part to check first.</p></li>\n<li><h3>Clean the grille and blower</h3><p>With the power off, remove the grille and vacuum the blower wheel and housing. Dust packs unevenly on the blades and throws the wheel off balance, which makes it wobble and hum. Wash the grille in warm soapy water and let it dry.</p><p><strong>Done right:</strong> the blower wheel and housing are free of dust.</p></li>\n<li><h3>Tighten everything that can loosen</h3><p>Tighten the screws that hold the motor plate to the housing, and check that the blower wheel is pushed fully onto the motor shaft. Bend the grille's spring clips slightly outward so the grille sits tight against the ceiling. Check that the housing itself is firmly fastened to the joist.</p><p><strong>Done right:</strong> nothing moves when you wiggle the motor plate or the grille.</p></li>\n<li><h3>Oil or replace a noisy motor</h3><p>Spin the blower by hand. If it feels rough or squeaks, put one or two drops of light non-detergent machine oil where the shaft enters the motor, if the motor isn't sealed. If the grinding comes back within weeks, or the wheel wobbles on a bent shaft, replace the motor with the exact model listed on the housing label.</p><p><strong>Done right:</strong> the blower spins smoothly and quietly by hand.</p></li>\n<li><h3>Fix a flapping damper or vent cap</h3><p>The damper flap at the housing outlet should swing freely and close fully. Clean it, and bend it back into shape if it's sticking. Outside, check the wall or roof vent cap: a broken or missing flap rattles in the wind and lets cold air in. Replace a damaged cap.</p><p><strong>Done right:</strong> the damper opens and closes smoothly, and the vent cap flap seats closed when the fan is off.</p></li>\n<li><h3>Secure the duct</h3><p>In the attic, check that the duct is fastened to the fan outlet with a clamp or foil HVAC tape, isn't resting on the housing, and runs as short and straight as possible to the outside. A duct that sags or is crushed makes the fan strain and roar. Insulated duct also cuts noise and condensation.</p><p><strong>Done right:</strong> the duct is attached, supported and free of kinks.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Replace the fan or call a pro if:</strong> the fan is still loud after cleaning and a new motor, it's rated above about 1.5 sones, or the duct needs to be rerouted through a finished ceiling. For a quiet fan, look for a sone rating of 1.0 or lower when you replace it.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is my bathroom fan so loud all of a sudden?</h3><p>A sudden change usually means something came loose, the blower wheel picked up dust and lost balance, or the motor bearings started to fail. Clean and tighten it first, then check the motor.</p>\n<h3>Can I oil a bathroom exhaust fan motor?</h3><p>If the motor isn&#x27;t sealed, one or two drops of light non-detergent machine oil on the shaft can quiet it. Many newer motors are sealed and can&#x27;t be oiled; replace them when they get noisy.</p>\n<h3>What is a quiet bathroom fan rating?</h3><p>Fan noise is rated in sones. Around 1.0 sone or lower is considered quiet; older fans are often 3 to 4 sones.</p>\n<h3>Why does my bathroom fan rattle when it&#x27;s windy?</h3><p>The flap in the outside vent cap or the damper in the fan is moving in the wind. Clean or bend the damper so it closes fully, and replace a broken vent cap.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$60"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Non-contact voltage tester\", \"Screwdriver\", \"Vacuum with brush attachment\", \"Step ladder\", \"Flashlight\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Light machine oil (non-detergent)\", \"Foil HVAC tape\", \"Replacement fan motor (exact model match, if needed)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=kfUBWt-2c-c"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Turn off the power, remove the grille and vacuum the blower, since dust throws it off balance. Tighten the motor plate and grille clips, oil or replace a grinding motor, and free a flapping damper or vent cap. For a quiet replacement, choose a fan rated 1.0 sone or lower."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop a loud bathroom fan: clean the blower, tighten loose parts, oil or replace a worn motor, free the damper, and fix a rattling duct or vent cap."
+    }
+  ],
+  "media": [],
+  "hero_slot": "noisy-bathroom-exhaust-fan-hero"
+}

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a door knob, choose the right function (passage, privacy or keyed) and measure the backset, usually 2-3/8 or 2-3/4 in. Remove the old knobs and latch, install the new latch with the bevel facing the door's closing direction, attach the knobs, and adjust the strike plate."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace an interior or exterior door knob in about 15 minutes: pick the right function and backset, swap the latch, and align it with the strike plate."
     }
   ],
   "media": [],

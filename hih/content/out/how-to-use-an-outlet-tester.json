@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To use an outlet tester, plug it into each outlet and compare the lights with the chart printed on the tester. The chart shows correct wiring and common faults such as open ground or reversed hot and neutral. On GFCI outlets, press the tester's button to confirm the protection trips."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Check your outlets in seconds with a plug-in tester: what each light pattern means, how to test GFCI protection, and which results mean call a pro."
     }
   ],
   "media": [],

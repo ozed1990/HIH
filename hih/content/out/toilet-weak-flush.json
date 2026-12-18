@@ -1,0 +1,72 @@
+{
+  "blog_handle": "plumbing",
+  "blog_title": "Plumbing Basics",
+  "article": {
+    "title": "Toilet Has a Weak Flush? How to Fix It",
+    "handle": "toilet-weak-flush",
+    "summary": "Fix a weak flushing toilet: raise the tank water level, adjust the chain and flapper, clean clogged rim jets and the siphon jet, and clear partial clogs.",
+    "tags": [
+      "Beginner",
+      "Plumbing",
+      "Bathroom",
+      "Toilets"
+    ],
+    "body": "<p class=\"guide-intro\">A toilet flushes well when a lot of water drops from the tank into the bowl very fast. Anything that lowers the amount of water or slows it down, such as a low tank level, a flapper that closes early or mineral-clogged jets, weakens the flush. Work through these checks in order; the first ones take minutes.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> wear rubber gloves, and never mix vinegar or toilet cleaners with bleach. Don't use chemical drain openers in a toilet; they can damage it and splash back.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Check the tank water level</h3><p>Lift the tank lid. The water should come to the fill line marked inside the tank, usually about 1 in below the top of the overflow tube. If it's lower, raise the float: turn the adjustment screw on the fill valve, or slide the float clip up its rod. Flush and let it refill to check.</p><p><strong>Done right:</strong> the tank fills to the line, about 1 in below the overflow tube.</p></li>\n<li><h3>Adjust the chain and flapper</h3><p>Hold the handle down and watch the flapper. If it drops shut before the tank is mostly empty, the chain is too long or the flapper is too buoyant. Leave about 1/2 in of slack in the chain. On an adjustable flapper, turn the dial to a setting that keeps it open longer.</p><p><strong>Done right:</strong> a normal tap on the handle empties most of the tank.</p></li>\n<li><h3>Check the bowl water level</h3><p>The refill tube from the fill valve should clip to the overflow tube so some water refills the bowl after each flush. If it has fallen off, the bowl stays low and the flush is weaker. Clip it back on, pointing into the overflow tube.</p><p><strong>Done right:</strong> the refill tube is clipped on and the bowl refills to its normal level.</p></li>\n<li><h3>Look at the rim jets</h3><p>Hold a small mirror under the rim of the bowl and look at the row of small holes. White or brown crust around them, or a weak, uneven swirl when you flush, means minerals are blocking them. Poke each hole gently with a stiff wire to break up the crust.</p><p><strong>Done right:</strong> you can see open holes all the way around the rim.</p></li>\n<li><h3>Soak the jets in vinegar</h3><p>Turn off the water at the stop valve and flush to empty the tank. Cover the rim jets with waterproof duct tape, then pour about 1 quart of white vinegar into the overflow tube. It runs into the rim channel and stays there. Leave it for at least 1 hour, or overnight for heavy buildup. Remove the tape, turn the water on and flush a few times.</p><p><strong>Done right:</strong> after the soak, water swirls evenly around the bowl.</p></li>\n<li><h3>Clear the siphon jet</h3><p>Most toilets also have a larger hole low in the bowl that points into the drain: the siphon jet. Bail the bowl water out with a cup or sponge, then clear the crust from that hole with the wire. A vinegar-soaked rag pressed into it for an hour helps with heavy buildup.</p><p><strong>Done right:</strong> you can push the wire freely into the siphon jet.</p></li>\n<li><h3>Clear a partial clog</h3><p>If the bowl fills high and drains slowly, something is partly blocking the trap. Use a flange plunger first, then a toilet auger: feed the cable into the drain opening, crank it clockwise, and pull it back. Flush to test.</p><p><strong>Done right:</strong> the bowl empties with one flush and refills to its normal level.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed plumber if:</strong> several drains are slow or gurgle when you flush (a main line or vent problem), the toilet still flushes weakly after all these checks, or the toilet is cracked. A very old toilet may simply be worth replacing.</p></aside>\n<h2>FAQ</h2>\n<h3>Why does my toilet flush weak but isn&#x27;t clogged?</h3><p>The usual causes are a low tank water level, a flapper that closes too early, or mineral deposits clogging the rim jets and siphon jet. All three reduce how much water reaches the bowl, and how fast.</p>\n<h3>How do you clean clogged toilet jets?</h3><p>Turn off the water, flush to empty the tank, tape over the rim holes, and pour about a quart of white vinegar into the overflow tube. Let it sit at least an hour, then remove the tape and flush.</p>\n<h3>Can low water pressure cause a weak flush?</h3><p>Not directly. A gravity toilet flushes with the water stored in the tank, so pressure only affects how fast the tank refills. If the tank fills to the line, pressure isn&#x27;t the problem.</p>\n<h3>How high should the water be in a toilet tank?</h3><p>Up to the fill line marked inside the tank, usually about 1 in below the top of the overflow tube.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–90 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$20"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Small mirror\", \"Stiff wire or a straightened coat hanger\", \"Toilet auger or flange plunger\", \"Rubber gloves\", \"Small cup or sponge\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"White vinegar (1 quart)\", \"Waterproof duct tape\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=dfZ_qxW2DnU"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "A weak flush usually means too little water reaches the bowl too slowly. Raise the tank water level to about 1 in below the overflow tube, leave about 1/2 in of chain slack, and clean mineral-clogged rim jets and the siphon jet with a quart of white vinegar. Then clear any partial clog with an auger."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix a weak flushing toilet: raise the tank water level, adjust the chain and flapper, clean clogged rim jets and the siphon jet, and clear partial clogs."
+    }
+  ],
+  "media": [],
+  "hero_slot": "toilet-weak-flush-hero"
+}

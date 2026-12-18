@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To keep pipes from freezing, insulate exposed pipes in unheated areas, seal drafts near them, and add UL-listed heat cable where pipes still freeze. Drain outdoor faucets before winter. On nights below 20°F, keep the heat at the same setting day and night, open sink cabinets, and let a faucet drip."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop frozen and burst pipes: find the at-risk pipes, seal drafts, add foam insulation, and know what to do on nights below 20°F."
     }
   ],
   "media": [

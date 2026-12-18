@@ -1,0 +1,72 @@
+{
+  "blog_handle": "plumbing",
+  "blog_title": "Plumbing Basics",
+  "article": {
+    "title": "Low Water Pressure in House? Causes and Fixes",
+    "handle": "low-water-pressure-in-house",
+    "summary": "Low water pressure? Test it with a $10 gauge, check the main valve and pressure regulator, clean aerators, and find leaks before you call a plumber.",
+    "tags": [
+      "Beginner",
+      "Plumbing",
+      "Troubleshooting",
+      "Water"
+    ],
+    "body": "<p class=\"guide-intro\">Weak water flow can come from one clogged faucet or from a problem that affects the whole house. Testing first saves you from guessing. This guide shows how to measure your pressure, narrow down the cause, and fix the common ones yourself.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn valves slowly, and don't adjust a pressure regulator above 80 psi; pressure that high can damage pipes, water heaters and appliances.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Check if it&#x27;s one fixture or the whole house</h3><p>Run cold water at a few faucets on different floors and the shower. If only one faucet or showerhead is weak, the problem is at that fixture. If everything is weak, or hot and cold are both low, the problem is in the main supply.</p><p><strong>Done right:</strong> you know whether you're fixing one fixture or the whole house.</p></li>\n<li><h3>Test the pressure with a gauge</h3><p>Screw a water pressure test gauge (about $10) onto the outdoor faucet or the washing machine valve closest to where the water enters the house. Make sure no other water is running, then open the faucet fully and read the gauge. Most homes should read between 40 and 80 psi, and many plumbers aim for about 50.</p><p><strong>Done right:</strong> you've written down a reading in psi.</p></li>\n<li><h3>Make sure the main shut-off is fully open</h3><p>A main valve left partly closed after a repair is a common cause of low pressure everywhere. Turn a gate valve counterclockwise until it stops, or set a ball valve lever in line with the pipe. Check the meter valve too, if someone was working on the line.</p><p><strong>Done right:</strong> the main shut-off is fully open.</p></li>\n<li><h3>Check the pressure regulator</h3><p>Many homes on city water have a pressure-reducing valve (PRV), a bell-shaped brass valve near the main shut-off. To raise the pressure, loosen the locknut on top and turn the adjusting screw clockwise a quarter turn at a time, checking the gauge each time. If the reading stays low or keeps jumping, the regulator may be failing.</p><p><strong>Done right:</strong> the gauge reads 45–60 psi, or you know the regulator needs replacing.</p></li>\n<li><h3>Clean clogged aerators and showerheads</h3><p>For a single weak fixture, unscrew the aerator from the faucet tip (wrap the jaws of your wrench in tape to protect the finish). Rinse out grit, scrub the screen with a toothbrush, and soak it in white vinegar for an hour if it's crusted with minerals. Do the same with a showerhead's inlet screen.</p><p><strong>Done right:</strong> the fixture runs a full, even stream.</p></li>\n<li><h3>Look for a hidden leak</h3><p>A leak steals pressure and shows up on your water bill. Turn off every faucet and water-using appliance, then watch the meter's flow indicator for 15 minutes. If it moves, something is leaking: check toilets, outdoor faucets and the water heater's relief valve first.</p><p><strong>Done right:</strong> the meter stays still with everything off, or you've found the leak.</p></li>\n<li><h3>Ask your water utility</h3><p>If the pressure is low right at the meter, the problem may be on the utility side: main breaks, high demand or low pressure in your area. Neighbors with the same problem are a good sign of this. Call the utility and give them your gauge reading.</p><p><strong>Done right:</strong> you know whether the low pressure starts before or after your meter.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed plumber if:</strong> the pressure regulator needs replacing, you have old galvanized steel pipes (they clog inside with rust), the pressure is fine at the meter but low everywhere inside, or you find a leak you can't reach.</p></aside>\n<h2>FAQ</h2>\n<h3>What is normal water pressure for a house?</h3><p>Most homes should be between 40 and 80 psi, and many plumbers set it around 50. Below 40 psi usually feels weak, and above 80 psi can damage pipes and appliances.</p>\n<h3>Why did my water pressure suddenly drop?</h3><p>Common causes are a partly closed main valve after a repair, a failing pressure regulator, a leak, or a problem on the utility&#x27;s side such as a main break. A clog usually builds up slowly instead.</p>\n<h3>Why is only my shower pressure low?</h3><p>Usually a clogged showerhead or flow restrictor, or a worn shower cartridge. Clean the showerhead first; if both hot and cold are weak only at that shower, the valve cartridge is the next suspect.</p>\n<h3>Can a water softener cause low water pressure?</h3><p>Yes. A clogged resin bed, a stuck valve or a softener that&#x27;s too small for the house can all reduce flow. Put the softener in bypass: if the pressure comes back, the softener is the cause.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$10–$30"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Water pressure test gauge (hose thread)\", \"Adjustable wrench\", \"Old toothbrush\", \"Flashlight\", \"Bowl\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"White vinegar\", \"Plumber's tape (PTFE)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=37LJFCOkMlc"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Test your pressure with a hose-thread gauge on the faucet nearest the main; most homes should read 40 to 80 psi. If it's low everywhere, make sure the main valve is fully open and adjust or replace the pressure regulator. If only one fixture is weak, clean its aerator or showerhead."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Low water pressure? Test it with a $10 gauge, check the main valve and pressure regulator, clean aerators, and find leaks before you call a plumber."
+    }
+  ],
+  "media": [],
+  "hero_slot": "low-water-pressure-in-house-hero"
+}

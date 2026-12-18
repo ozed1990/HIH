@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To remove wallpaper, protect the floor and turn off power to the outlets, then find out what kind of paper you have. Peel off the face layer, soak the backing with warm water or a steamer, and scrape at a low angle. Wash off the leftover glue and repair the wall before painting."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Remove wallpaper cleanly: find out what type you have, peel the face, soak the backing, scrape at a low angle, then wash off every trace of glue."
     }
   ],
   "media": [],

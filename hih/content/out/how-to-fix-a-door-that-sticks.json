@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix a door that sticks, find where it rubs, then tighten every hinge screw. Drive a 3 in screw through the top hinge into the framing to pull the door back into line, and repair any stripped holes. Sand or plane only what still rubs, then seal the bare wood."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix a sticking door without taking it off: find where it rubs, tighten and lengthen hinge screws, repair stripped holes, and only plane as a last resort."
     }
   ],
   "media": [

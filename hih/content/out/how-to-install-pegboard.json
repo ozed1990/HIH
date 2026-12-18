@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install pegboard, plan the layout, then screw 1x2 furring strips into the studs so the board stands off the wall and the hooks fit behind it. Cut the panels to size, screw them to the strips with washers, and hang the hooks with clips or locks so they don't fall out."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Hang a pegboard that holds tools without sagging: mount furring strips to studs for hook clearance, screw the pegboard on and lay out your tools."
     }
   ],
   "media": [],

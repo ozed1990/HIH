@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To regrout a backsplash, protect the counter and shut off the outlets, then remove the old grout with a grout saw or oscillating tool. Pick sanded grout for joints over 1/8 in, pack it in with a float, sponge and buff the tile, caulk the corners, and seal the grout after it cures."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Refresh a stained or cracked backsplash: rake out the old grout, choose sanded or unsanded, pack new grout at an angle, sponge, buff and seal."
     }
   ],
   "media": [],

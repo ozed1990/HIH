@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a showerhead, unscrew the old head, clean the old tape and mineral buildup off the shower arm threads, and wrap new thread seal tape clockwise two or three times. Screw on the new head by hand, snug it gently with a wrench and cloth, then run the water and check for leaks."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Swap an old showerhead for a new one: remove it without twisting the pipe, clean the threads, wrap thread tape the right way, and check for leaks."
     }
   ],
   "media": [

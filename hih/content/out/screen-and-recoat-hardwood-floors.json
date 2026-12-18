@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To screen and recoat hardwood floors, first confirm the floor has no wax and no deep scratches through the finish. Empty and deep-clean the room, abrade the finish with a rented buffer, and vacuum and tack up every bit of dust. Roll on a new coat of polyurethane and let it cure."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Refresh dull, lightly scratched hardwood without sanding: check the finish, deep-clean, abrade with a screen, then roll on new polyurethane."
     }
   ],
   "media": [],

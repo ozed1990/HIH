@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To clean a dryer vent, unplug the dryer, pull it out and disconnect the duct. Vacuum the lint screen housing and dryer outlet, then run a vent brush through the duct from inside and outside. Check the outside hood flap opens freely, reconnect the duct and run the dryer to test."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Clean your dryer vent to dry clothes faster and cut fire risk: disconnect the duct, brush the lint out from both ends, and check the outside flap."
     }
   ],
   "media": [],

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a kitchen faucet, count the sink holes and buy a faucet that fits, then shut off the water and relieve the pressure. Disconnect and remove the old faucet, mount the new one, and connect the supply lines. Remove the aerator, flush the lines, and check for leaks."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a kitchen faucet in an afternoon: shut off the water, free the old one with a basin wrench, mount the new faucet and test for leaks."
     }
   ],
   "media": [],

@@ -58,6 +58,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a floor transition strip, choose the right profile for the two floor heights, keep the expansion gap open, and cut the track and molding to the doorway width. Fasten the track to the subfloor, not the floating floor, then press the molding into the track until it seats."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Pick the right transition molding for each doorway, leave room for a floating floor to move, and fasten the track so the strip sits flat and stays put."
     }
   ],
   "media": [

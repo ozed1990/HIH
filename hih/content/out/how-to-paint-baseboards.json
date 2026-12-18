@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To paint baseboards, clean them, scuff-sand the old finish, and fill the nail holes. Caulk the gap along the wall, prime bare or glossy spots, and protect the floor with tape. Brush on two thin coats of semi-gloss paint, pull the tape while the paint is still slightly soft, and let it cure."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Paint baseboards with a smooth, durable finish: clean, scuff-sand, fill and caulk, protect the floor, then brush two thin coats of trim enamel."
     }
   ],
   "media": [],

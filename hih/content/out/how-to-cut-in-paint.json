@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To cut in paint, use a 2–2.5 in angled sash brush and a small pail. Load only the bottom third of the bristles, lay paint about an inch away from the edge, then draw a steady line back toward it. Feather the band out and keep a wet edge so it blends into the roller."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Cut in clean paint lines at ceilings and trim without tape: pick the right brush, load it correctly, and use the two-pass method pro painters use."
     }
   ],
   "media": [],

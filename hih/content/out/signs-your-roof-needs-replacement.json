@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "Signs your roof needs replacement include an age over 20 years, curling or missing shingles, granules in the gutters, daylight or water stains in the attic, and repeated leaks. Check from the ground with binoculars and in the attic with a flashlight. Never walk the roof; hire a local, insured roofer."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Check your roof safely from the ground and the attic, spot the signs of a failing roof, handle storm damage, and hire a roofer you can trust."
     }
   ],
   "media": [

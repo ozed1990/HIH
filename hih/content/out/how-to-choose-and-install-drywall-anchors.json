@@ -58,6 +58,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To choose a drywall anchor, weigh the item and check for a stud first. Use plastic anchors for light items, self-drilling anchors for medium loads, and toggle or snap-toggle anchors for heavy ones. Drill the size printed on the package, set the anchor, attach the item and test it before loading."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Match the anchor to the weight: when to find a stud, which anchor type to use for light, medium and heavy items, and how to install it so it holds."
     }
   ],
   "media": [

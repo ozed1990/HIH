@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install cabinet hardware, choose the size and placement, then set a cabinet hardware jig to your hole spacing. Put tape over the drill spot to prevent tear-out, drill straight through from the front, and attach the knobs or pulls with the supplied screws. A full kitchen takes 2–4 hours."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install cabinet pulls and knobs that line up perfectly: pick the placement, set a drilling jig once, drill clean holes and tighten the hardware."
     }
   ],
   "media": [],

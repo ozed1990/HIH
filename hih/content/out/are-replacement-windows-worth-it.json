@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "Replacement windows are worth it when your windows are drafty, fogged, rotting or hard to operate, or when you plan to stay in the home for years. Energy savings alone rarely pay back the $450–$2,600 per window. Compare energy labels, get two or three quotes, and check rebates first."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Find out if new windows are worth it for your home: check your old windows, weigh energy, comfort and resale benefits, and compare quotes the smart way."
     }
   ],
   "media": [

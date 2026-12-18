@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To unclog a toilet without a plunger, stop it from overflowing by closing the supply valve, then pour in dish soap and hot (not boiling) water and wait 15 minutes. If it's still clogged, use a toilet auger or a wet-dry vacuum to pull the clog out, then test with a flush."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "No plunger? Stop the overflow, then try dish soap and hot water, a wire hanger wrapped in a rag, or a wet-dry vacuum, and know when to call a plumber."
     }
   ],
   "media": [],

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a light switch, turn off the breaker and confirm the power is off with a non-contact tester. Label the wires, connect the ground to the green screw first, then the two hot wires to the brass screws. Fold the wires in, mount the switch, restore power and test."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Safely replace a standard single-pole light switch: kill and verify power, label wires, connect ground and terminals correctly, and test."
     }
   ],
   "media": [

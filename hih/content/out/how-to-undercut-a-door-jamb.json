@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To undercut a door jamb, stack a scrap of the new flooring and its underlayment against the jamb as a height guide. Lay a flush-cut or oscillating saw flat on the guide and cut through the casing and jamb, clear out the cut pieces, and test-fit the flooring underneath."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Undercut door jambs and casing so new flooring slides underneath for a clean edge: use a scrap of your floor as a guide and cut flush with a jamb saw."
     }
   ],
   "media": [],

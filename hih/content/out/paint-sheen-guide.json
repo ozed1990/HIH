@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "Use flat or matte paint on ceilings and walls where you want to hide flaws, eggshell or satin for most living spaces, kitchens and bathrooms, and semi-gloss or gloss on trim, doors and cabinets. Higher sheens are easier to clean but show flaws. Test a sample on the wall first."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Choose the right paint sheen for every room: flat, matte, eggshell, satin, semi-gloss and gloss, and how each one handles light, dirt and wear."
     }
   ],
   "media": [],

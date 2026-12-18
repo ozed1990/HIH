@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To patch a hole in drywall, match the method to the size: spackle for small holes, a self-adhesive mesh patch for holes up to about 4 in, and a screwed-in drywall piece for larger ones. Apply thin coats, feather the edges, then sand, prime and paint so the patch disappears."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Patch drywall holes from nail-size to fist-size: pick the right method, apply thin coats, feather the edges, and get a repair that disappears under paint."
     }
   ],
   "media": [

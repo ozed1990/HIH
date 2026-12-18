@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a toilet fill valve, shut off the water, flush and sponge the tank dry, and disconnect the supply line. Unscrew the old valve, adjust the new one so its critical-level mark sits 1 in above the overflow tube, install it, then turn on the water and set the water level."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix a toilet that runs, hisses or refills slowly by replacing the fill valve: drain the tank, swap the valve, set the height and adjust the water level."
     }
   ],
   "media": [],

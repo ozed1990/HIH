@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a door sweep, measure the door's width and the gap under it, cut the sweep to width, and hold it so the seal just touches the threshold. Screw or stick it to the inside face of the door, then open and close the door to check that it seals without dragging."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Close the drafty gap under an exterior door with a screw-on door sweep: measure, cut to width, set the height, and fasten it in under 30 minutes."
     }
   ],
   "media": [

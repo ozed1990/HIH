@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To remove mold from shower caulk, clean off the soap scum, then press paper towels soaked in a diluted bleach solution onto the caulk and leave them for a few hours. Remove the towels, scrub and rinse. If black stains remain inside the caulk, cut it out and recaulk."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Get black mold off shower caulk: try a bleach-soaked towel treatment first, know when the mold is inside the caulk, and stop it coming back."
     }
   ],
   "media": [],

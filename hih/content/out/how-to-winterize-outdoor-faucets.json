@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To winterize outdoor faucets, disconnect and drain every hose before the first freeze. On standard faucets, shut the indoor valve, open the outside tap and drain the line. Frost-free faucets only need the hose removed. Add an insulated faucet cover and check the faucet after the first hard freeze."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Protect outdoor faucets from burst pipes: disconnect hoses, shut off and drain the line, and insulate the spigot before the first hard freeze."
     }
   ],
   "media": [

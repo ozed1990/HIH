@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To seal grout, wait at least 48–72 hours after new grout is installed, or deep-clean old grout and let it dry completely. Apply a penetrating grout sealer to the joints only, wipe any excess off the tile, and let it cure. A drop of water that beads up means the seal worked."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Seal tile grout to block stains and mildew: deep-clean the joints, let them dry, apply a penetrating sealer, wipe the excess and test with water."
     }
   ],
   "media": [],

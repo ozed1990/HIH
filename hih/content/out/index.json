@@ -579,5 +579,75 @@
     "title": "How to Keep Pipes From Freezing This Winter",
     "figures": 2,
     "steps": 7
+  },
+  {
+    "handle": "winterize-outdoor-faucet-without-shut-off-valve",
+    "blog": "plumbing",
+    "title": "Winterize an Outdoor Faucet With No Shut-Off Valve",
+    "figures": 1,
+    "steps": 7
+  },
+  {
+    "handle": "water-softener-not-using-salt",
+    "blog": "maintenance",
+    "title": "Water Softener Not Using Salt? Causes and Fixes",
+    "figures": 0,
+    "steps": 7
+  },
+  {
+    "handle": "water-softener-not-regenerating",
+    "blog": "maintenance",
+    "title": "Water Softener Not Regenerating? How to Troubleshoot It",
+    "figures": 0,
+    "steps": 7
+  },
+  {
+    "handle": "is-water-valve-open-or-closed",
+    "blog": "plumbing",
+    "title": "Is a Water Valve Open or Closed? How to Tell Every Type",
+    "figures": 1,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-turn-off-water-at-the-meter",
+    "blog": "plumbing",
+    "title": "How to Turn Off Water at the Meter (Curb Stop)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "water-shut-off-valve-leaking",
+    "blog": "plumbing",
+    "title": "Water Shut-Off Valve Leaking? How to Fix It",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "low-water-pressure-in-house",
+    "blog": "plumbing",
+    "title": "Low Water Pressure in House? Causes and Fixes",
+    "figures": 0,
+    "steps": 7
+  },
+  {
+    "handle": "toilet-weak-flush",
+    "blog": "plumbing",
+    "title": "Toilet Has a Weak Flush? How to Fix It",
+    "figures": 0,
+    "steps": 7
+  },
+  {
+    "handle": "bathroom-exhaust-fan-not-working",
+    "blog": "bathroom",
+    "title": "Bathroom Exhaust Fan Not Working? Troubleshooting",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "noisy-bathroom-exhaust-fan",
+    "blog": "bathroom",
+    "title": "How to Fix a Noisy Bathroom Exhaust Fan",
+    "figures": 0,
+    "steps": 6
   }
 ]

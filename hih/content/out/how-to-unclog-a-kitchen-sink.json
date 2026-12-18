@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To unclog a kitchen sink, run the garbage disposal first, then plunge the drain with the other basin sealed. If it's still slow, put a bucket under the P-trap, remove it and clean it out, then snake the trap arm. Finish by flushing with hot water and keeping grease out of the drain."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Clear a clogged kitchen sink in order: check the disposal, plunge correctly, clean the P-trap, then snake the drain, with no harsh chemicals."
     }
   ],
   "media": [

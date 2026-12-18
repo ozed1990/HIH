@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To paint kitchen cabinets, label and remove the doors, drawers and hardware, then degrease every surface. Fill and scuff-sand, clean off the dust, and apply a bonding primer. Brush or roll two thin coats of cabinet enamel, and let it cure before heavy use. Plan on 3–5 days."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Paint kitchen cabinets with a hard, smooth finish: label and remove doors, degrease, scuff-sand, apply a bonding primer, then thin coats of enamel."
     }
   ],
   "media": [],

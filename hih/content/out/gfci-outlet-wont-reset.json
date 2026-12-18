@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "If a GFCI outlet won't reset, press TEST, then RESET firmly. If it still won't reset, check for a tripped breaker, look for another GFCI upstream on the same circuit, and unplug everything on the circuit. If none of that works, the outlet has likely failed and should be replaced."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "A GFCI outlet that won't reset usually has no power or is tripped upstream. Check these causes in order, safely and without opening the box."
     }
   ],
   "media": [

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a deck board, check the joists under it for rot, remove the old fasteners, and cut out the damaged section so both ends land on the center of a joist. Fit a new board of the same size with a 1/8 in gap, and fasten it with two deck screws at each joist."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a rotted or cracked deck board: check the joists underneath, remove the fasteners, cut new boards to land on joists and screw them down."
     }
   ],
   "media": [],

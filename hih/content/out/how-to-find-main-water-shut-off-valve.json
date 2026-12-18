@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "Your main water shut-off valve is usually where the water line enters the house, often in the basement, crawl space, garage or utility room, on the wall facing the street. If it isn't there, check near the water meter. Test the valve, then label it so everyone can find it fast."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Find your home's main water shut-off before an emergency: where to look, how to tell the valve type, how to test it safely, and what to do if it's stuck."
     }
   ],
   "media": [

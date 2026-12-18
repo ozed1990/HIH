@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install floating shelves, mark the height, find the studs, and level and pre-drill the bracket. Drive structural screws into every stud and use heavy-duty anchors only in the gaps. Slide the shelf onto the rods, secure it from underneath, and load it gradually while checking that it stays level."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install floating shelves level and solid: find the studs, mount the hidden bracket with the right fasteners, and slide on the shelf for a clean look."
     }
   ],
   "media": [

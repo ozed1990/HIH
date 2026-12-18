@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a peel-and-stick tile backsplash, degrease and dry the wall, mark a level start line, and dry-fit the tiles to plan cuts. Press tiles on row by row, cut around outlets with the power off, then trim the ends and seal the edges with caulk. Most kitchens take 3–5 hours."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install a peel-and-stick tile backsplash in one afternoon: prep the wall, set a level line, cut around outlets, and seal the edges so it lasts."
     }
   ],
   "media": [

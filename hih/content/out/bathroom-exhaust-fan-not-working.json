@@ -1,0 +1,72 @@
+{
+  "blog_handle": "bathroom",
+  "blog_title": "Bathroom Fixes",
+  "article": {
+    "title": "Bathroom Exhaust Fan Not Working? Troubleshooting",
+    "handle": "bathroom-exhaust-fan-not-working",
+    "summary": "Bathroom fan dead, humming or not pulling air? Check the breaker and GFCI, clean the blower, free a seized motor, test the damper and duct, then repair.",
+    "tags": [
+      "Beginner",
+      "Bathroom",
+      "Electrical",
+      "Troubleshooting"
+    ],
+    "body": "<p class=\"guide-intro\">A bathroom fan that stops working lets moisture build up, which leads to mildew and peeling paint. What the fan does when you switch it on tells you where to look: silent means power or the switch, humming means a stuck motor, and running with no suction means a blocked damper or duct.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn the circuit off at the breaker before you remove the grille or touch the motor, and confirm it's off with a non-contact voltage tester. Leave wiring repairs inside the switch box or ceiling to an electrician if you're not comfortable with them.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Note what the fan does</h3><p>Switch the fan on and listen. <strong>Silent</strong> points to power, the switch or wiring. <strong>Hums but doesn't spin</strong> points to a seized motor or a blower jammed with dust. <strong>Runs but steam lingers</strong> points to a stuck damper or a blocked duct.</p><p><strong>Done right:</strong> you know which of the three problems you have.</p></li>\n<li><h3>Check the breaker and GFCI</h3><p>Bathroom circuits are often protected by a GFCI outlet, sometimes in another bathroom, the garage or outside. Press <strong>Reset</strong> on every GFCI nearby, then check the breaker panel for a tripped breaker. If the fan has a timer or humidity switch, make sure it's set to run.</p><p><strong>Done right:</strong> GFCIs and breaker are reset, and the fan either runs or is still silent with power available.</p></li>\n<li><h3>Clean the grille and blower</h3><p>With the breaker off, pull the grille down and squeeze its spring clips to remove it. Vacuum the dust off the blower wheel and housing with a brush attachment. A thick layer of dust slows the blower and can make the motor overheat.</p><p><strong>Done right:</strong> the blower wheel is clean and you can see its blades.</p></li>\n<li><h3>Spin the blower by hand</h3><p>Turn the blower wheel with a finger. It should spin freely for a moment. If it's stiff or won't turn, the motor bearings are seizing. A drop of light machine oil on the shaft sometimes frees it, but a motor that hummed and seized will usually fail again soon.</p><p><strong>Done right:</strong> the wheel spins freely, or you know the motor needs replacing.</p></li>\n<li><h3>Test the damper and duct</h3><p>Turn the power back on, run the fan and hold a square of toilet paper against the grille. A working fan holds it in place. If it falls, check that the flap (damper) in the housing outlet swings open, and that the outside vent cap opens when the fan runs. Look in the attic for a crushed, disconnected or kinked duct.</p><p><strong>Done right:</strong> the fan holds the tissue against the grille.</p></li>\n<li><h3>Replace the motor or the fan</h3><p>If the motor is seized or burned out, note the model number on the label inside the housing and order the exact replacement motor. It usually unplugs from a socket in the housing and comes off with one or two screws. If the fan is old, noisy or undersized, a whole new fan or an upgrade kit that fits the existing housing is often the better buy.</p><p><strong>Done right:</strong> the fan runs, holds the tissue test, and clears the mirror within about 20 minutes after a shower.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed electrician if:</strong> there's no power at the fan with the breaker and GFCI reset, the breaker trips again, you smell burning, or the wiring needs work. Call a contractor for a duct that's missing or vents into the attic instead of outside.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is my bathroom fan humming but not spinning?</h3><p>The motor is getting power but can&#x27;t turn, usually because its bearings are seizing or the blower wheel is jammed with dust. Clean it and spin it by hand; if it stays stiff, replace the motor.</p>\n<h3>How do I know if my bathroom fan is working?</h3><p>Hold a square of toilet paper against the grille with the fan running. If the fan holds it in place, it&#x27;s pulling air. If it falls, check the damper and duct.</p>\n<h3>Why did my bathroom fan suddenly stop working?</h3><p>Most often a tripped GFCI or breaker, a failed switch or timer, or a motor that overheated and seized. Check power first, then the motor.</p>\n<h3>Can I replace just the motor in a bathroom fan?</h3><p>Yes, if you can find the exact replacement for your model. The motor usually unplugs inside the housing. For older fans, a full replacement or an upgrade kit is often easier.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–90 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$60"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Non-contact voltage tester\", \"Screwdriver\", \"Vacuum with brush attachment\", \"Step ladder\", \"Flashlight\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Replacement fan motor (exact model match, if needed)\", \"Toilet paper square (for the airflow test)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=S7QFIzAZ1LU"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "If your bathroom fan is silent, reset the GFCI and breaker and check the switch. If it hums but doesn't spin, turn the power off, clean the blower and spin it by hand; a stiff motor needs replacing. If it runs but doesn't clear steam, check the damper, vent cap and duct."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Bathroom fan dead, humming or not pulling air? Check the breaker and GFCI, clean the blower, free a seized motor, test the damper and duct, then repair."
+    }
+  ],
+  "media": [],
+  "hero_slot": "bathroom-exhaust-fan-not-working-hero"
+}

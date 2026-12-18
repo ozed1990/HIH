@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To clean gutters, set the ladder at a 4-to-1 angle on firm ground, scoop the debris out by hand, and flush each run with a hose toward the downspout. Clear any clogged downspouts, then check the hangers, seams and fascia for damage. Plan on cleaning them at least twice a year."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Clean gutters and downspouts safely: set up your ladder with the 4-to-1 rule, scoop out debris, flush the system, and spot problems early."
     }
   ],
   "media": [

@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To rescreen a window, pull out the old spline and screen, then lay the new screen over the frame so it overlaps every edge. Use a spline roller to press the spline into the channel, starting at a corner and keeping the screen taut. Trim the excess with a utility knife."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a torn window screen in about 20 minutes: pull the old spline, lay new screen over the frame, roll in fresh spline and trim the excess."
     }
   ],
   "media": [],

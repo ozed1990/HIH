@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace a bathroom exhaust fan motor, find the model number inside the housing, turn off the breaker and confirm the power is off. Unplug and remove the old motor, install the matching motor or a replacement kit, attach the grille, restore power and test that it pulls air."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Quiet a noisy bathroom fan with an upgrade kit or new motor in the existing housing: kill the power, remove the old motor, install the new one and test."
     }
   ],
   "media": [],

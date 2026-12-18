@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install quarter round, prime and paint the stock first, then measure each wall. Cope or miter the inside corners and miter the outside corners. Nail it to the baseboard, not the floor, so a floating floor can still move. Finish by filling the nail holes, caulking and touching up the paint."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install quarter round to hide flooring gaps: measure, cope or miter the corners, nail it to the baseboard (not the floor), then fill, caulk and paint."
     }
   ],
   "media": [],

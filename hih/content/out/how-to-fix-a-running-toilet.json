@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix a running toilet, first find the leak: put food coloring in the tank and wait 15 minutes. Color in the bowl means a worn flapper. Otherwise check the water level and chain. Adjust the chain, replace the flapper, or replace the fill valve if water keeps running into the overflow tube."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Find out why your toilet keeps running with a 10-minute dye test, then fix the flapper, chain or fill valve yourself with basic tools."
     }
   ],
   "media": [

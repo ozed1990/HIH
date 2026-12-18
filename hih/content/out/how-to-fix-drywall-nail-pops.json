@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix drywall nail pops, press the wall to find the loose area, then drive drywall screws into the stud about 1.5 in above and below the popped nail. Set or pull the old nail, fill all the dimples with spackle, then sand, prime and paint to blend the repair."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix drywall nail pops so they don't come back: secure the panel with new screws, set the old nail, then fill, sand and touch up the paint."
     }
   ],
   "media": [

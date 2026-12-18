@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To flush a water heater, turn off the gas or the power, shut the cold water supply, and connect a hose to the drain valve. Open a hot tap, drain the tank, and flush with short bursts of cold water until it runs clear. Refill the tank completely before turning the heat back on."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Flush sediment from a gas or electric tank water heater: turn off the heat, drain through a hose, flush until clear, and refill before restoring power."
     }
   ],
   "media": [],

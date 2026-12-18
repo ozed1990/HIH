@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To caulk exterior windows, pick a dry day above 40°F and an exterior-grade sealant. Remove the old, failing caulk, clean the joint, and fill deep gaps with backer rod. Run a steady bead where the trim meets the siding, but leave the weep holes at the bottom open so water can drain."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Caulk exterior windows to stop drafts and water: remove old caulk, fill wide gaps with backer rod, lay a smooth bead and keep weep holes open."
     }
   ],
   "media": [],

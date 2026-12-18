@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install under-cabinet lighting, measure each cabinet run and plan the bars and cords. Mount plug-in LED bars near the front edge of the cabinet bottom so the light hits the counter, link the bars, route the cords out of sight, and add a switch or remote before testing."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Add plug-in under-cabinet LED lights with no electrician: plan the layout, mount bars near the front edge, hide the cords and plug into a nearby outlet."
     }
   ],
   "media": [],

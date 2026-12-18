@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install solar path lights, choose spots that get 6–8 hours of direct sun, and space them about 6–8 ft apart. Turn the lights on and let them charge for a full day, then push the stakes into moist soil without hammering the light heads. Wipe the panels clean every few months."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install solar path lights that shine all night: pick sunny spots, space them evenly, stake them without breaking them and keep the panels clean."
     }
   ],
   "media": [],

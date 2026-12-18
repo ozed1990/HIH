@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install pull-out cabinet shelves, measure the real opening between the hinges and the face frame, not the cabinet's outside size, then buy a kit that fits. Position the base or slides so the door and hinges clear, screw it down to the cabinet floor, and test the full slide."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Add pull-out shelves to base cabinets: measure the true opening around hinges and face frames, mount the slides square, and test the clearance."
     }
   ],
   "media": [],

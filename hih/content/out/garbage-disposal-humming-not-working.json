@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "A humming garbage disposal is usually jammed. Cut the power, remove any object with tongs, then insert a 1/4 in hex key into the socket under the unit and work it back and forth to free the flywheel. Press the red reset button, restore power and test with cold water running."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "A humming disposal is usually jammed, not broken. Cut the power, free the flywheel with a hex wrench, press reset and get it grinding again in minutes."
     }
   ],
   "media": [

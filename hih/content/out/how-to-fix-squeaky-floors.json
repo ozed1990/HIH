@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix squeaky floors, walk the floor to pinpoint the squeak and find the joist below it. Under carpet, drive breakaway screws through into the joist. On hardwood, pre-drill, drive trim screws into the joist and fill the holes. Re-test and add screws until the squeak stops."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop squeaky floors without tearing anything out: find the joist, then screw the subfloor down through carpet or hardwood and hide the fix."
     }
   ],
   "media": [

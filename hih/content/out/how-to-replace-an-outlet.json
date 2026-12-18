@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To replace an outlet, turn off the breaker and confirm the power is off with a tester. Photograph the wiring, choose a matching replacement (GFCI where code requires it), and connect the wires: black to brass, white to silver, ground to green. Mount the outlet, restore power and test it."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a worn or broken outlet on an existing circuit: kill the power, verify it's dead, wire the new receptacle correctly and test it before you finish."
     }
   ],
   "media": [],

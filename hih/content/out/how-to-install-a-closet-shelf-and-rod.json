@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a closet shelf and rod, mark a level line at shelf height, about 68–70 in for a single rod, and screw 1x4 cleats into the studs along the back and side walls. Mount the rod sockets, add a center bracket for spans over about 4 ft, then set the shelf on the cleats and drop in the rod."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install a sturdy closet shelf and hanging rod: set the right heights, screw cleats into studs, add a center bracket for long spans, and level everything."
     }
   ],
   "media": [],

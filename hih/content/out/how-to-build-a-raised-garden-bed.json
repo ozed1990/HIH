@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To build a raised garden bed, pick a level spot with 6–8 hours of sun, cut untreated or rot-resistant boards and corner posts, and screw the frame together. Level it in place, line the bottom with hardware cloth and cardboard to block pests and weeds, then fill it with a loose soil and compost mix."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Build a 4×8 ft cedar raised garden bed: pick a sunny site, assemble a square frame, block weeds and burrowing pests, and fill it with the right soil mix."
     }
   ],
   "media": [

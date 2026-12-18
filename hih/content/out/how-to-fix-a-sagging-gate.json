@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To fix a sagging gate, first make sure the post is solid. Tighten or upgrade the hinge screws to longer ones, lift the gate back to square, and install an anti-sag cable running from the top hinge corner down to the opposite bottom corner. Tighten the turnbuckle until the gate swings freely."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix a wooden gate that drags: tighten the hinges, square it back up, and add an anti-sag cable or brace so the latch lines up again."
     }
   ],
   "media": [

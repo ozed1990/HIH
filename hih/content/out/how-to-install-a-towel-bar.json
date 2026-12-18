@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To install a towel bar, mount it about 48 in above the floor, find a stud for at least one bracket, and mark level holes. Screw into the stud and use a sturdy anchor for the other bracket, then mount the brackets and slide on the bar. A towel bar holds better when one side hits a stud."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install a bathroom towel bar that stays put: choose the height, find studs or use the right anchors, mount the brackets level, and set the bar."
     }
   ],
   "media": [],

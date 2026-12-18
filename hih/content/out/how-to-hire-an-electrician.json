@@ -59,6 +59,12 @@
       "key": "quick_answer",
       "type": "multi_line_text_field",
       "value": "To hire an electrician, check their state license and insurance, get two or three written quotes, and confirm who pulls the permit and schedules the inspection. Expect roughly $40–$120 per hour nationally, plus materials. Hire one for panel, new circuit and wiring work rather than doing it yourself."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Know when to call an electrician, what it typically costs, how to check licenses and permits, and the questions to ask before you hire one."
     }
   ],
   "media": [],

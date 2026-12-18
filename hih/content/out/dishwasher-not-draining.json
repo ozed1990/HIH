@@ -1,0 +1,72 @@
+{
+  "blog_handle": "kitchen",
+  "blog_title": "Kitchen",
+  "article": {
+    "title": "Dishwasher Not Draining? How to Fix It",
+    "handle": "dishwasher-not-draining",
+    "summary": "Water left in the dishwasher? Clean the filter, clear the drain hose and air gap, check the disposal knockout, and test the drain cycle step by step.",
+    "tags": [
+      "Beginner",
+      "Kitchen",
+      "Appliances",
+      "Troubleshooting"
+    ],
+    "body": "<p class=\"guide-intro\">A little water in the bottom of a dishwasher after a cycle is normal on some models, but standing water over the filter means the drain is blocked somewhere. Most blockages are in the filter, the drain hose, the air gap or the garbage disposal connection. Work through them in that order.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn the dishwasher off at the breaker or unplug it before you reach into the tub or pull it out. The water may be hot; let it cool first.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Bail out the standing water</h3><p>Turn the power off. Lay towels on the floor, then scoop the water from the tub with a cup and soak up the rest with a towel or turkey baster, so you can see the filter.</p><p><strong>Done right:</strong> the bottom of the tub is empty enough to reach the filter.</p></li>\n<li><h3>Clean the filter</h3><p>Most dishwashers made since about 2010 have a manual filter in the tub floor. Twist the cylinder counterclockwise, lift it out with the flat screen under it, and rinse both in warm soapy water. Scrub off grease and food with a toothbrush. Check the sump below for glass, bones or seeds, then put the filter back until it locks.</p><p><strong>Done right:</strong> the filter is clean and clicks back into place.</p></li>\n<li><h3>Run the disposal and check the knockout</h3><p>If the dishwasher drains into a garbage disposal, run the disposal with cold water to clear it; a full disposal blocks the dishwasher drain. If the disposal is new, the plastic knockout plug inside its dishwasher inlet may never have been removed. Knock it out with a screwdriver and hammer from inside the inlet, and fish the plug out of the disposal.</p><p><strong>Done right:</strong> the disposal runs clear and its dishwasher inlet is open.</p></li>\n<li><h3>Clean the air gap</h3><p>Some sinks have a small chrome cap next to the faucet: the air gap. Pull or twist the cap off, remove the cover underneath, and clear any gunk with a toothbrush or pipe cleaner. If water spills from the air gap when the dishwasher drains, it's clogged.</p><p><strong>Done right:</strong> the air gap is clean and no water spills from it.</p></li>\n<li><h3>Check the drain hose</h3><p>Under the sink, follow the dishwasher's drain hose to the disposal or drain. It should loop up high under the counter and must not be kinked or crushed behind the dishwasher. Loosen the clamp at the drain end, pull the hose off over a pan, and blow or flush through it to clear a clog.</p><p><strong>Done right:</strong> the hose is clear, has a high loop, and is clamped back on tight.</p></li>\n<li><h3>Test the drain cycle</h3><p>Turn the power back on and run a short rinse or drain cycle (on many models, press Cancel or Start/Reset to force a drain). Listen for the drain pump humming. If it hums but no water moves, something is jammed in the pump; if it's silent, the pump or control may have failed.</p><p><strong>Done right:</strong> the tub drains completely within a couple of minutes.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call an appliance repair technician if:</strong> the drain pump is silent or hums without moving water after you've cleared the filter, hose and air gap, the dishwasher shows an error code that points to the pump, or water leaks onto the floor.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is there standing water in my dishwasher?</h3><p>Usually a clogged filter, a blocked drain hose or air gap, or a full garbage disposal. Clean the filter first; it&#x27;s the most common cause.</p>\n<h3>Is it normal to have a little water in the bottom of a dishwasher?</h3><p>A small amount around the sump keeps the seals wet on many models. Water that covers the filter or sits on the tub floor means it isn&#x27;t draining.</p>\n<h3>How do I force my dishwasher to drain?</h3><p>On many models, pressing Cancel or Start/Reset, or holding Start for a few seconds, starts a drain. Check your manual for your model.</p>\n<h3>Can a garbage disposal stop a dishwasher from draining?</h3><p>Yes. If the disposal is full of food or a new disposal still has its knockout plug, the dishwasher can&#x27;t drain into it.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$15"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Towels and a shallow pan\", \"Cup or turkey baster\", \"Screwdriver\", \"Pliers\", \"Old toothbrush\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Dish soap\", \"White vinegar\", \"Baking soda\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=DblKFzV99O8"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "If water sits in your dishwasher, turn off the power and clean the filter in the tub floor first. Then run the garbage disposal, clean the sink air gap, and check the drain hose for kinks or clogs. If the drain pump hums or stays silent after that, the pump needs service."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Water left in the dishwasher? Clean the filter, clear the drain hose and air gap, check the disposal knockout, and test the drain cycle step by step."
+    }
+  ],
+  "media": [],
+  "hero_slot": "dishwasher-not-draining-hero"
+}

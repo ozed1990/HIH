@@ -1,0 +1,72 @@
+{
+  "blog_handle": "electrical",
+  "blog_title": "Electrical Basics",
+  "article": {
+    "title": "How to Install a Ceiling Fan (Replacing a Light)",
+    "handle": "how-to-install-a-ceiling-fan",
+    "summary": "Replace a ceiling light with a fan: confirm a fan-rated box, shut off and test the power, mount the bracket, wire it, hang the blades and balance it.",
+    "tags": [
+      "Intermediate",
+      "Electrical",
+      "Lighting",
+      "Half day"
+    ],
+    "body": "<p class=\"guide-intro\">A ceiling fan can replace an existing ceiling light if the box above it can hold a fan's weight and motion. This guide covers that swap, using the light's existing wiring and switch. A helper makes lifting the motor much easier.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn off the breaker and test every wire with a non-contact voltage tester. A ceiling fan must hang from a box marked <strong>\"Acceptable for fan support\"</strong>; a standard light box can pull loose. Fan blades must be at least 7 ft above the floor. Some areas require a permit; check with your local building department.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Check the ceiling box</h3><p>Turn off the breaker, remove the old light and look inside the box. It must be metal or a heavy plastic box stamped for fan support and screwed to a joist or a fan brace. If it isn't, install a fan-rated box with a brace that expands between the joists, following its instructions, before you go further.</p><p><strong>Done right:</strong> the box is marked for fan support and doesn't move when you pull on it.</p></li>\n<li><h3>Confirm the power is off</h3><p>Hold a non-contact voltage tester to every wire in the box. Leave the old light's wires disconnected and capped until you're ready to wire the fan.</p><p><strong>Done right:</strong> the tester stays silent on every wire.</p></li>\n<li><h3>Mount the bracket</h3><p>Screw the fan's mounting bracket to the box with the screws that came with the fan, or with the box's fan-rated screws. Pull the wires through the center of the bracket.</p><p><strong>Done right:</strong> the bracket is tight and level, with the wires hanging through it.</p></li>\n<li><h3>Hang and wire the fan</h3><p>Assemble the downrod and canopy on the ground, then hang the motor on the bracket's hook or ball socket so your hands are free. Following the fan's diagram, connect ground to ground (green and bare copper), white to white, and the house black wire to the fan's black (motor) and blue (light) wires if one switch will run both. Twist on wire connectors and tug each wire.</p><p><strong>Done right:</strong> every connection is tight and the wires are folded neatly into the box.</p></li>\n<li><h3>Attach the canopy, blades and light</h3><p>Lift the canopy and screw it to the bracket. Attach each blade to its bracket, then the blade brackets to the motor, tightening every screw firmly. Install the light kit and bulbs if your fan has them.</p><p><strong>Done right:</strong> every blade screw is tight and the blades are at least 7 ft above the floor.</p></li>\n<li><h3>Test and balance</h3><p>Turn the power on and run the fan at each speed with the pull chains or remote. If it wobbles, check that the blades are tight, then use the balancing kit: clip the weight to the middle of one blade at a time to find the one that reduces the wobble, then stick the weight on top of that blade.</p><p><strong>Done right:</strong> the fan runs smoothly at every speed and the light works.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed electrician if:</strong> there's no fan-rated box and no attic access to install a brace, you want separate wall switches for the fan and light and there's only one switch wire, the ceiling is higher than about 12 ft, or the wiring in the box is aluminum or damaged.</p></aside>\n<h2>FAQ</h2>\n<h3>Can I replace a ceiling light with a ceiling fan?</h3><p>Yes, if the ceiling box is rated for fan support and securely fastened to the framing. If it isn&#x27;t, install a fan-rated box and brace first.</p>\n<h3>How do I know if my ceiling box can hold a fan?</h3><p>Look inside the box for a marking such as &quot;Acceptable for fan support&quot;. Standard light boxes aren&#x27;t built for a fan&#x27;s weight and motion.</p>\n<h3>How high should a ceiling fan be from the floor?</h3><p>The blades must be at least 7 ft above the floor. Use a shorter downrod or a flush-mount fan in rooms with low ceilings.</p>\n<h3>Why does my new ceiling fan wobble?</h3><p>Usually a loose blade or blade bracket, or blades that are slightly out of balance. Tighten every screw, then use the balancing kit that comes with the fan.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Intermediate"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "2–4 hours"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$100–$300"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Non-contact voltage tester\", \"Sturdy ladder\", \"Screwdrivers\", \"Wire stripper\", \"Adjustable wrench\", \"Drill/driver\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Ceiling fan with mounting kit\", \"Fan-rated ceiling box or fan brace (if needed)\", \"Wire connectors\", \"Balancing kit (usually included)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=T4jPQzMpq9o"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "First confirm the ceiling box is marked for fan support and fastened to the framing. Turn off the breaker and test the wires, mount the fan bracket, hang the motor, and connect ground, white to white and black to black and blue. Attach the blades at least 7 ft above the floor, then balance it."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a ceiling light with a fan: confirm a fan-rated box, shut off and test the power, mount the bracket, wire it, hang the blades and balance it."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-install-a-ceiling-fan-hero"
+}

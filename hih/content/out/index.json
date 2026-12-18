@@ -649,5 +649,47 @@
     "title": "How to Fix a Noisy Bathroom Exhaust Fan",
     "figures": 0,
     "steps": 6
+  },
+  {
+    "handle": "dishwasher-not-draining",
+    "blog": "kitchen",
+    "title": "Dishwasher Not Draining? How to Fix It",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-clean-a-garbage-disposal",
+    "blog": "kitchen",
+    "title": "How to Clean a Garbage Disposal (Safely)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "kitchen-sink-drain-leaking",
+    "blog": "kitchen",
+    "title": "Kitchen Sink Drain Leaking? How to Find and Fix It",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "outlet-not-working",
+    "blog": "electrical",
+    "title": "Outlet Not Working? How to Troubleshoot It Safely",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-install-a-dimmer-switch",
+    "blog": "electrical",
+    "title": "How to Install a Dimmer Switch (Single-Pole)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-install-a-ceiling-fan",
+    "blog": "electrical",
+    "title": "How to Install a Ceiling Fan (Replacing a Light)",
+    "figures": 0,
+    "steps": 6
   }
 ]

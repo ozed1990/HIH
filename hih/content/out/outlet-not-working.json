@@ -1,0 +1,72 @@
+{
+  "blog_handle": "electrical",
+  "blog_title": "Electrical Basics",
+  "article": {
+    "title": "Outlet Not Working? How to Troubleshoot It Safely",
+    "handle": "outlet-not-working",
+    "summary": "Dead outlet? Reset nearby GFCIs, check the breaker and wall switch, test with a plug-in tester, and know when a loose connection needs an electrician.",
+    "tags": [
+      "Beginner",
+      "Electrical",
+      "Troubleshooting",
+      "Under 30 minutes"
+    ],
+    "body": "<p class=\"guide-intro\">An outlet that suddenly stops working is usually not broken. Most of the time a GFCI somewhere else has tripped, a breaker has tripped, or the outlet is controlled by a wall switch. This guide walks through those checks first, then tells you when the problem is wiring that needs an electrician.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> don't open the outlet box or touch wires unless the breaker is off and a non-contact voltage tester confirms it. Stop and call an electrician if you see scorch marks, smell burning, or the outlet is warm.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Test with a known-good device</h3><p>Plug in a lamp or phone charger that works in another outlet. Try both receptacles of the outlet. Some outlets have one half wired to a wall switch, so the top may work while the bottom doesn't.</p><p><strong>Done right:</strong> you're sure the outlet is dead, not the device.</p></li>\n<li><h3>Check the wall switches</h3><p>Flip every wall switch in the room, especially one near the door that doesn't seem to control a light. In many bedrooms and living rooms, a switch controls one outlet for a lamp.</p><p><strong>Done right:</strong> you've tried every switch in the room with the device plugged in.</p></li>\n<li><h3>Reset GFCI outlets</h3><p>A GFCI outlet (the one with Test and Reset buttons) protects outlets downstream of it, which can be in another room, the garage, the basement, outside or a bathroom. Press <strong>Reset</strong> firmly on every GFCI you can find, then test your outlet again.</p><p><strong>Done right:</strong> every GFCI is reset and clicks into place.</p></li>\n<li><h3>Check the breaker panel</h3><p>Open the panel and look for a breaker handle sitting in the middle or off position. Push it fully to OFF, then back to ON. An AFCI or dual-function breaker may have a test button and trip indicator. If the breaker trips again immediately, leave it off and call an electrician.</p><p><strong>Done right:</strong> all breakers are fully on, and none trips again.</p></li>\n<li><h3>Test the outlet with a tester</h3><p>Plug a plug-in outlet tester into the outlet. Its lights show whether it has power and whether it's wired correctly. Test the outlets on either side too: if several in a row are dead, a loose connection is likely at the last working outlet or the first dead one.</p><p><strong>Done right:</strong> you know whether the outlet has no power, bad wiring, or a fault upstream.</p></li>\n<li><h3>Know when to stop</h3><p>If the breakers and GFCIs are fine and the outlet is still dead, the cause is usually a loose wire, often a worn push-in (backstab) connection, or a failed receptacle. Replacing an outlet is a common DIY job if you're comfortable with it; follow our <a href=\"/blogs/electrical/how-to-replace-an-outlet\">guide to replacing an outlet</a> with the breaker off and the wires verified dead.</p><p><strong>Done right:</strong> you've either replaced the receptacle safely or booked an electrician.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed electrician if:</strong> a breaker keeps tripping, an outlet or cover plate is warm, discolored or smells burnt, several outlets lost power at once without a tripped breaker or GFCI, you have aluminum wiring, or you're not comfortable opening the box.</p></aside>\n<h2>FAQ</h2>\n<h3>Why would an outlet suddenly stop working?</h3><p>Most often a tripped GFCI elsewhere, a tripped breaker, or a wall switch that controls the outlet. A loose wire or a worn-out receptacle are the next most common causes.</p>\n<h3>Can a GFCI in another room cause an outlet to stop working?</h3><p>Yes. One GFCI can protect several outlets downstream, including ones in other rooms, the garage or outside. Reset every GFCI you can find.</p>\n<h3>Why is half of my outlet not working?</h3><p>One half may be controlled by a wall switch. Flip the switches in the room. If neither half works, it&#x27;s not a switch issue.</p>\n<h3>Is a dead outlet dangerous?</h3><p>Not by itself, but a dead outlet with scorch marks, a burning smell or heat is a fire risk. Turn off the breaker and call an electrician.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "15–45 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$15"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Plug-in outlet tester\", \"Non-contact voltage tester\", \"Lamp or phone charger\", \"Flashlight\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=trLeLJdMWWI"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Plug a working lamp into both halves of the outlet, then flip the room's wall switches. Next, reset every GFCI outlet nearby and check the panel for a tripped breaker. If the outlet is still dead, test it with a plug-in tester; a loose wire or a worn receptacle is the likely cause."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Dead outlet? Reset nearby GFCIs, check the breaker and wall switch, test with a plug-in tester, and know when a loose connection needs an electrician."
+    }
+  ],
+  "media": [],
+  "hero_slot": "outlet-not-working-hero"
+}

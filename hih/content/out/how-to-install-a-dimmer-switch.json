@@ -1,0 +1,72 @@
+{
+  "blog_handle": "electrical",
+  "blog_title": "Electrical Basics",
+  "article": {
+    "title": "How to Install a Dimmer Switch (Single-Pole)",
+    "handle": "how-to-install-a-dimmer-switch",
+    "summary": "Replace a light switch with a dimmer: pick an LED-compatible model, shut off and test the power, connect line, load and ground, and set the trim.",
+    "tags": [
+      "Intermediate",
+      "Electrical",
+      "Lighting",
+      "Under 1 hour"
+    ],
+    "body": "<p class=\"guide-intro\">Swapping a standard switch for a dimmer takes under an hour and makes any room easier to light. The key is choosing a dimmer that matches your bulbs and your switch type. This guide covers a single-pole switch, the kind where one switch controls the light; for a light controlled from two places you need a 3-way dimmer.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> turn off the breaker for the switch and confirm with a non-contact voltage tester on every wire in the box before you touch anything. Dimmers are for lights only, never for outlets or ceiling fan motors unless the dimmer is rated for them. Some areas require a permit for electrical work; check with your local building department.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Choose the right dimmer</h3><p>Count the switches that control the light: one switch means single-pole, two means 3-way. Pick a dimmer marked for <strong>LED and CFL</strong> (often labeled \"CL\"), and make sure your bulbs say dimmable. Add up the bulb wattage and stay under the dimmer's LED rating, which is often 150 W.</p><p><strong>Done right:</strong> you have a dimmer that matches your switch type and bulbs.</p></li>\n<li><h3>Turn off the power and test</h3><p>Switch off the breaker for the light. Remove the cover plate and the two screws that hold the switch, and pull it out gently. Hold a non-contact voltage tester to every wire in the box, including any that don't go to the switch.</p><p><strong>Done right:</strong> the tester stays silent on every wire.</p></li>\n<li><h3>Label and disconnect the old switch</h3><p>A single-pole switch has two terminal screws plus a green ground screw. One wire is the <strong>line</strong> (power in) and the other is the <strong>load</strong> (to the light); on a standard switch they're interchangeable. Wrap tape on the wires to note where they went, then loosen the screws or release the push-in wires.</p><p><strong>Done right:</strong> the old switch is out and the wires are labeled.</p></li>\n<li><h3>Connect the dimmer</h3><p>Follow the dimmer's instructions. On most single-pole dimmers with wire leads, connect the green lead to the bare copper ground, and the two black leads to the two switch wires with wire connectors. Some smart and electronic dimmers have a dedicated line and load and need a neutral (white) wire; if the box has no neutral, choose a model that doesn't require one.</p><p><strong>Done right:</strong> every connector is tight, no bare copper shows except the ground, and a gentle tug doesn't pull a wire out.</p></li>\n<li><h3>Mount it and restore power</h3><p>Fold the wires neatly into the box, screw the dimmer in straight, and attach the plate. Turn the breaker on and test the full range of the dimmer.</p><p><strong>Done right:</strong> the light turns on, dims smoothly and turns off.</p></li>\n<li><h3>Set the low-end trim</h3><p>If LED bulbs flicker, buzz or don't turn on at the lowest setting, adjust the dimmer's low-end trim (a small dial or a setting in the app) following its instructions, until the light is steady at its lowest level.</p><p><strong>Done right:</strong> the light is steady from the lowest to the highest setting.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed electrician if:</strong> the box has more wires than a simple switch (other circuits pass through it), you find aluminum wiring, there's no ground, the box is too crowded for the dimmer, or the light still flickers with a compatible dimmer and bulbs.</p></aside>\n<h2>FAQ</h2>\n<h3>Can I put a dimmer switch on any light?</h3><p>On most lights, if the bulbs are dimmable and the dimmer is rated for them. Don&#x27;t put a standard dimmer on an outlet or a ceiling fan motor.</p>\n<h3>Why do my LED lights flicker on a dimmer?</h3><p>The dimmer may not be designed for LEDs, the bulbs may not be dimmable, or the low-end trim needs adjusting. Use an LED-rated (CL) dimmer and dimmable bulbs.</p>\n<h3>Does a dimmer switch need a neutral wire?</h3><p>Many basic dimmers don&#x27;t. Some smart and electronic dimmers do. Check the box before you buy, and choose a no-neutral model if your switch box has no white neutral wires.</p>\n<h3>What is the difference between a single-pole and a 3-way dimmer?</h3><p>A single-pole dimmer controls a light from one switch. A 3-way dimmer is for a light controlled from two switches, such as at the top and bottom of stairs.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Intermediate"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$15–$40"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Non-contact voltage tester\", \"Screwdrivers (flat and Phillips)\", \"Wire stripper\", \"Needle-nose pliers\", \"Masking tape and marker\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"LED-compatible dimmer switch (single-pole or 3-way, to match)\", \"Wire connectors (usually included)\", \"Dimmable LED bulbs\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=eeYl1gqYl14"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Choose an LED-rated dimmer that matches your switch type and stay under its LED rating, often 150 W. Turn off the breaker and test every wire, then connect the green lead to ground and the two black leads to the old switch wires. Mount it, restore power and set the low-end trim."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Replace a light switch with a dimmer: pick an LED-compatible model, shut off and test the power, connect line, load and ground, and set the trim."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-install-a-dimmer-switch-hero"
+}

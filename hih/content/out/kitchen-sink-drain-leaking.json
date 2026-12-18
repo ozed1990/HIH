@@ -1,0 +1,72 @@
+{
+  "blog_handle": "kitchen",
+  "blog_title": "Kitchen",
+  "article": {
+    "title": "Kitchen Sink Drain Leaking? How to Find and Fix It",
+    "handle": "kitchen-sink-drain-leaking",
+    "summary": "Find a leak under the kitchen sink: test the strainer, slip nuts, P-trap and disposal, then tighten, reseal with plumber's putty, or replace the washer.",
+    "tags": [
+      "Beginner",
+      "Kitchen",
+      "Plumbing",
+      "Repair"
+    ],
+    "body": "<p class=\"guide-intro\">Leaks under a kitchen sink almost always come from the drain, not the supply lines, and only drip when water runs. The trick is finding the exact spot. This guide shows how to test each part of the drain and fix the common leaks: loose slip nuts, worn washers and a failed strainer seal.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> wear gloves, keep a bucket under the trap, and turn off and unplug the garbage disposal before you work near it. Don't use chemical drain cleaners before taking apart a drain.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Dry everything and find the leak</h3><p>Empty the cabinet and wipe every pipe dry. Fill the sink with a few inches of water, then pull the stopper and watch the drain with a flashlight. Hold a dry paper towel against each joint: the strainer under the sink, each slip nut, the P-trap and the disposal. The wet towel shows where the leak is.</p><p><strong>Done right:</strong> you know which joint is leaking.</p></li>\n<li><h3>Tighten the slip nuts</h3><p>The large plastic or metal nuts on the tailpiece and P-trap are slip nuts. Tighten a leaking one by hand, then a quarter turn more with pliers. Plastic nuts crack if you overtighten them.</p><p><strong>Done right:</strong> the joint stays dry when you run water again.</p></li>\n<li><h3>Replace a worn washer</h3><p>If tightening doesn't stop it, unscrew the nut over a bucket and look at the beveled washer inside. A flattened, cracked or missing washer leaks. Replace it with one the same size, with the beveled side facing toward the joint, then retighten the nut.</p><p><strong>Done right:</strong> the new washer is seated straight and the joint is dry.</p></li>\n<li><h3>Reseal a leaking strainer</h3><p>If water drips from under the sink basket, the putty seal has failed. Disconnect the tailpiece, unscrew the large locknut under the sink with a strainer wrench, and push the strainer up and out. Scrape the old putty off the sink, roll a 1/2-in rope of fresh plumber's putty around the strainer's flange, press it into the hole and tighten the locknut from below. Wipe off the putty that squeezes out.</p><p><strong>Done right:</strong> the strainer sits tight in the sink and stays dry with a full sink of water.</p></li>\n<li><h3>Check the disposal connections</h3><p>If the disposal is the leak, find where: the sink flange at the top (reseal it like a strainer), the dishwasher hose inlet on the side (tighten its clamp), or the discharge pipe (tighten the bolt or replace its gasket). Water from the bottom of the disposal body means the unit itself has failed.</p><p><strong>Done right:</strong> you've fixed the connection, or you know the disposal needs replacing.</p></li>\n<li><h3>Test with a full sink</h3><p>Fill both bowls, release them at the same time, and watch every joint with a dry towel. Leave a paper towel under the trap overnight to catch slow drips.</p><p><strong>Done right:</strong> the paper towel is dry the next morning.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a plumber if:</strong> the leak comes from the wall drain or the pipe behind the trap, water damage has softened the cabinet floor, the drain pipes are corroded metal, or the leak keeps coming back after you've replaced washers and resealed the strainer.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is my kitchen sink leaking underneath only when the water runs?</h3><p>Drain leaks only show up when water flows through them. Look at the strainer, the slip nuts on the tailpiece and P-trap, and the disposal connections.</p>\n<h3>How do I fix a leaking kitchen sink strainer?</h3><p>Remove the strainer, scrape off the old putty, press a fresh rope of plumber&#x27;s putty around the flange, and tighten the locknut from below.</p>\n<h3>Should I use plumber&#x27;s tape on slip nuts?</h3><p>No. Slip-joint nuts seal with their beveled washers, not the threads. Replace the washer instead of wrapping the threads.</p>\n<h3>How much does it cost to fix a leaking sink drain?</h3><p>Usually $5–$30 for washers, putty or a new strainer if you do it yourself.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–90 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$5–$30"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Flashlight\", \"Paper towels\", \"Bucket\", \"Adjustable pliers (tongue-and-groove)\", \"Basket strainer wrench or spud wrench\", \"Putty knife\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Plumber's putty\", \"Replacement slip-joint washers\", \"Basket strainer kit (if needed)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=qg1NLEs_Zik"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Fill the sink, pull the stopper and hold dry paper towels against each drain joint to find the leak. Tighten a leaking slip nut a quarter turn past hand-tight, replace a worn washer, or reseal a dripping basket strainer with fresh plumber's putty. Then test with a full sink."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Find a leak under the kitchen sink: test the strainer, slip nuts, P-trap and disposal, then tighten, reseal with plumber's putty, or replace the washer."
+    }
+  ],
+  "media": [],
+  "hero_slot": "kitchen-sink-drain-leaking-hero"
+}

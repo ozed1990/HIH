@@ -1,0 +1,72 @@
+{
+  "blog_handle": "kitchen",
+  "blog_title": "Kitchen",
+  "article": {
+    "title": "How to Clean a Garbage Disposal (Safely)",
+    "handle": "how-to-clean-a-garbage-disposal",
+    "summary": "Clean and deodorize a garbage disposal safely: scrub the splash guard, flush with ice and salt, use baking soda and vinegar, and finish with citrus.",
+    "tags": [
+      "Beginner",
+      "Kitchen",
+      "Cleaning",
+      "Under 30 minutes"
+    ],
+    "body": "<p class=\"guide-intro\">A smelly disposal is usually caused by food stuck under the rubber splash guard and on the grinding chamber walls. Cleaning it takes about 15 minutes with things you already have. Do it every couple of weeks to keep odors away.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> never put your hand in a disposal. Turn it off at the wall switch and unplug it or switch off its breaker before you reach near the opening, and use tongs to remove objects. Don't pour chemical drain cleaners into a disposal.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Turn the power off</h3><p>Switch the disposal off and unplug it under the sink, or turn off its breaker. Shine a flashlight into the opening and remove any utensils, bottle caps or bones with tongs.</p><p><strong>Done right:</strong> the disposal can't start, and nothing hard is inside.</p></li>\n<li><h3>Scrub the splash guard</h3><p>The rubber flaps at the top of the drain trap a slimy layer of food that causes most of the smell. Fold the flaps up and scrub both sides with a brush and dish soap. If your splash guard lifts out, take it out and scrub it in the sink.</p><p><strong>Done right:</strong> the underside of the flaps is clean and no longer smells.</p></li>\n<li><h3>Grind ice and salt</h3><p>Turn the power back on. Drop in about 2 cups of ice and 1/2 cup of coarse salt, run cold water, and turn the disposal on until the grinding stops. The ice and salt scour the grinding plate and chamber walls.</p><p><strong>Done right:</strong> the disposal runs smoothly and the ice is gone.</p></li>\n<li><h3>Use baking soda and vinegar</h3><p>With the disposal off, pour in 1/2 cup of baking soda, then 1 cup of white vinegar. Let it foam for 10 minutes, then flush with hot tap water while you run the disposal for about 30 seconds.</p><p><strong>Done right:</strong> the foam has drained away and the sink drains freely.</p></li>\n<li><h3>Freshen with citrus peels</h3><p>Grind a few small pieces of lemon or orange peel with cold water running. They leave a fresh smell. Cut them into pieces no bigger than about 1 in so they grind easily.</p><p><strong>Done right:</strong> the disposal smells clean.</p></li>\n<li><h3>Keep it clean</h3><p>Run cold water for about 15 seconds after each use, and avoid grease, coffee grounds, eggshells, pasta, rice and fibrous scraps like celery and onion skins. Repeat the cleaning every two weeks, or whenever it starts to smell.</p><p><strong>Done right:</strong> you have a simple routine that keeps odors from coming back.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a plumber if:</strong> the smell comes from the drain beyond the disposal, the sink drains slowly after cleaning, the disposal leaks from the bottom, or it hums without grinding even after you reset it. A disposal that leaks from its body usually needs replacing.</p></aside>\n<h2>FAQ</h2>\n<h3>What is the best way to clean a garbage disposal?</h3><p>Scrub the splash guard, grind ice and coarse salt, then pour in baking soda and vinegar and flush with hot water. Finish with a few citrus peels for a fresh smell.</p>\n<h3>Why does my garbage disposal smell so bad?</h3><p>Food stuck under the rubber splash guard and on the chamber walls rots. Scrubbing the splash guard usually removes most of the smell.</p>\n<h3>Can I put bleach in my garbage disposal?</h3><p>It&#x27;s better not to. Bleach can damage seals, and mixing it with vinegar or other cleaners makes toxic fumes. Dish soap, baking soda and vinegar clean it safely.</p>\n<h3>How often should you clean a garbage disposal?</h3><p>About every two weeks, or whenever it starts to smell. Running cold water after each use keeps it cleaner in between.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "15–20 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$5"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Long-handled scrub brush or old toothbrush\", \"Tongs\", \"Flashlight\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Ice cubes (about 2 cups)\", \"Coarse salt or rock salt (1/2 cup)\", \"Baking soda (1/2 cup)\", \"White vinegar (1 cup)\", \"Lemon or orange peels\", \"Dish soap\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=9niGVcuJ9jE"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Turn off the power and scrub the underside of the rubber splash guard, where most odors come from. Grind about 2 cups of ice with 1/2 cup of coarse salt, then pour in 1/2 cup of baking soda and 1 cup of vinegar and flush with hot water. Finish with citrus peels."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Clean and deodorize a garbage disposal safely: scrub the splash guard, flush with ice and salt, use baking soda and vinegar, and finish with citrus."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-clean-a-garbage-disposal-hero"
+}

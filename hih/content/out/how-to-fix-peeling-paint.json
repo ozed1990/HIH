@@ -1,0 +1,72 @@
+{
+  "blog_handle": "painting-walls",
+  "blog_title": "Painting & Walls",
+  "article": {
+    "title": "How to Fix Peeling Paint on Walls and Trim",
+    "handle": "how-to-fix-peeling-paint",
+    "summary": "Fix peeling paint for good: find the moisture or bonding cause, scrape loose paint, feather-sand, skim the edges, prime, and repaint with the right paint.",
+    "tags": [
+      "Beginner",
+      "Painting & Walls",
+      "Repair",
+      "Weekend project"
+    ],
+    "body": "<p class=\"guide-intro\">Paint peels because it lost its grip: moisture got behind it, it went over a dirty or glossy surface, or latex was painted over old oil paint. If you only repaint, it peels again. This guide shows how to find the cause, take off the loose paint, smooth the edges so they don't show, and repaint so it sticks.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> in a home built before 1978, assume old paint may contain lead and test it before you scrape or sand. If it's positive, follow EPA lead-safe practices or hire a certified contractor. Wear a dust mask when sanding.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Find the cause</h3><p>Peeling in a bathroom or near a window usually means moisture. Peeling over a large area of a dry room usually means poor adhesion. On trim, check for oil paint under latex: rub a spot with a cotton ball and rubbing alcohol. Latex paint softens and rubs off; oil paint doesn't.</p><p><strong>Done right:</strong> you know whether the problem is moisture, a dirty surface or oil paint underneath.</p></li>\n<li><h3>Fix the moisture</h3><p>Run the bathroom fan during and for 20 minutes after showers, fix leaks, and caulk gaps around windows. Painting over a damp wall guarantees the paint will peel again.</p><p><strong>Done right:</strong> the area stays dry.</p></li>\n<li><h3>Scrape off the loose paint</h3><p>Scrape away every bit of loose or blistered paint with a paint scraper until you reach paint that's firmly stuck. Work gently so you don't gouge the drywall paper or wood.</p><p><strong>Done right:</strong> the remaining paint edges are tight and don't lift when you push the scraper under them.</p></li>\n<li><h3>Feather the edges</h3><p>Sand the edges of the scraped area with 120-grit sandpaper to taper them. For a smooth wall, skim the area with a thin coat of lightweight spackle, let it dry and sand it with 220-grit until you can't feel the edge.</p><p><strong>Done right:</strong> you can't feel a ridge where the old paint ends.</p></li>\n<li><h3>Clean and prime</h3><p>Wipe off the dust with a damp cloth and let it dry. Prime the whole repaired area with a bonding primer. Over old oil paint, use a bonding primer made for glossy or oil surfaces so the new latex paint grips.</p><p><strong>Done right:</strong> the repair is covered with an even coat of primer.</p></li>\n<li><h3>Repaint</h3><p>Apply two coats of paint, letting the first dry as directed. In bathrooms and laundry rooms, use a mildew-resistant bathroom paint in satin or semi-gloss.</p><p><strong>Done right:</strong> the repair blends into the wall and the paint is firmly bonded.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a pro if:</strong> paint tests positive for lead, peeling comes back because of a hidden leak or moisture in the wall, or a large area of exterior paint is failing.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is my paint peeling off the wall?</h3><p>Usually moisture behind the paint, paint applied over a dirty, glossy or damp surface, or latex paint applied over oil paint without the right primer.</p>\n<h3>Can I paint over peeling paint?</h3><p>No. New paint over loose paint will peel with it. Scrape off everything loose, feather the edges, prime and then repaint.</p>\n<h3>How do I stop paint from peeling in a bathroom?</h3><p>Control the moisture with an exhaust fan, prime properly, and use a mildew-resistant bathroom paint in satin or semi-gloss.</p>\n<h3>How do I know if old paint is oil-based?</h3><p>Rub a spot with a cotton ball dampened with rubbing alcohol. Latex softens and comes off on the cotton; oil-based paint doesn&#x27;t.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "2–4 hours plus drying"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$30–$70"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Paint scraper\", \"Putty knife\", \"Sanding block (120- and 220-grit)\", \"Drop cloth\", \"Dust mask\", \"Brush and small roller\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Lightweight spackle or joint compound\", \"Bonding primer\", \"Paint (bathroom paint for damp rooms)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=rksu9BAe6bY"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Find and fix the cause first, usually moisture or paint over a dirty or oil-painted surface. Scrape off all loose paint, feather the edges with 120-grit sandpaper and a thin skim of spackle, then prime with a bonding primer and apply two coats of paint. Test pre-1978 paint for lead before scraping."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix peeling paint for good: find the moisture or bonding cause, scrape loose paint, feather-sand, skim the edges, prime, and repaint with the right paint."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-fix-peeling-paint-hero"
+}

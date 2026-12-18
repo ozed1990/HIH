@@ -1,0 +1,72 @@
+{
+  "blog_handle": "outdoor-garden",
+  "blog_title": "Outdoor & Garden",
+  "article": {
+    "title": "How to Winterize a Lawn Mower for Storage",
+    "handle": "how-to-winterize-a-lawn-mower",
+    "summary": "Store your mower right: stabilize or run out the fuel, change the oil, clean the deck, sharpen the blade, service the plug and filter, and store it dry.",
+    "tags": [
+      "Beginner",
+      "Outdoor & Garden",
+      "Seasonal",
+      "Under 2 hours"
+    ],
+    "body": "<p class=\"guide-intro\">A gas mower left with old fuel in it over winter often won't start in spring, because the fuel goes stale and gums up the carburetor. An hour of care in fall prevents that and keeps the engine healthy. Check your owner's manual for your mower's oil type and capacity.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> work outdoors on a cool engine. Disconnect the spark plug wire before you touch the blade or tip the mower, and tip it with the air filter and carburetor side up so oil and fuel don't leak into them. Dispose of old oil and fuel at a recycling center.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Deal with the fuel</h3><p>Either add fuel stabilizer to a full tank and run the engine for 5 minutes so treated fuel reaches the carburetor, or run the engine until it stops from an empty tank. Follow your manual: some makers prefer one method over the other.</p><p><strong>Done right:</strong> the fuel in the mower is stabilized, or the tank and carburetor are empty.</p></li>\n<li><h3>Disconnect the spark plug</h3><p>Pull the rubber boot off the spark plug and tuck it away from the plug so the engine can't start while you work.</p><p><strong>Done right:</strong> the spark plug wire is off.</p></li>\n<li><h3>Change the oil</h3><p>Drain the old oil through the drain plug or by tipping the mower on its side (air filter up) over a drain pan. Refill with the type and amount in your manual and check the dipstick.</p><p><strong>Done right:</strong> fresh oil is at the full mark on the dipstick.</p></li>\n<li><h3>Clean the deck and sharpen the blade</h3><p>Tip the mower air-filter side up and scrape caked grass from under the deck with a putty knife, then hose it off. Remove the blade with a socket wrench, sharpen it with a file at its original angle, and reinstall it with the cutting edges facing the direction of rotation.</p><p><strong>Done right:</strong> the deck is clean and the blade is sharp and tight.</p></li>\n<li><h3>Replace the spark plug and air filter</h3><p>Remove the spark plug with a plug socket and install a new one of the same type, hand-tight plus a quarter turn. Replace a dirty paper air filter, or wash a foam one in soapy water and let it dry.</p><p><strong>Done right:</strong> the new plug and clean filter are installed.</p></li>\n<li><h3>Store it dry</h3><p>Reconnect the spark plug wire, wipe the mower down and store it in a dry shed or garage, away from furnaces and water heaters with open flames. Cover it loosely to keep dust off.</p><p><strong>Done right:</strong> the mower is clean, serviced and stored dry.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Take it to a small-engine shop if:</strong> the mower already runs rough or won't start, the carburetor leaks fuel, the blade is bent, or it's a riding mower and you're not comfortable servicing it.</p></aside>\n<h2>FAQ</h2>\n<h3>Should I drain the gas from my lawn mower for winter?</h3><p>Either drain it by running the engine dry, or add fuel stabilizer to a full tank and run the engine for 5 minutes. Check your owner&#x27;s manual for which one the maker recommends.</p>\n<h3>Do I need to change the oil before storing my mower?</h3><p>Yes. Used oil contains acids and moisture that can harm the engine while it sits. Fresh oil protects it over winter.</p>\n<h3>How do you tip a lawn mower without leaking oil?</h3><p>Tip it with the air filter and carburetor facing up, and disconnect the spark plug wire first.</p>\n<h3>Can I store a lawn mower outside in winter?</h3><p>It&#x27;s better in a dry shed or garage. If it must stay outside, cover it with a breathable cover and keep it off wet ground.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "1–2 hours"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$15–$40"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Socket wrench\", \"Spark plug socket\", \"Putty knife or deck scraper\", \"Garden hose\", \"Oil drain pan\", \"Work gloves\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Fuel stabilizer\", \"Engine oil (type in your manual)\", \"Spark plug\", \"Air filter\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=ZVn0MWGb0ko"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Add fuel stabilizer and run the engine 5 minutes, or run the tank dry, as your manual recommends. Disconnect the spark plug, change the oil, scrape the deck and sharpen the blade, then replace the spark plug and air filter. Store the mower in a dry shed or garage."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Store your mower right: stabilize or run out the fuel, change the oil, clean the deck, sharpen the blade, service the plug and filter, and store it dry."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-winterize-a-lawn-mower-hero"
+}

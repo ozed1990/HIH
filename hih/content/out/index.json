@@ -733,5 +733,47 @@
     "title": "How to Install Peel-and-Stick Floor Tile",
     "figures": 0,
     "steps": 6
+  },
+  {
+    "handle": "how-to-paint-a-ceiling",
+    "blog": "painting-walls",
+    "title": "How to Paint a Ceiling Without Streaks or Drips",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-fix-peeling-paint",
+    "blog": "painting-walls",
+    "title": "How to Fix Peeling Paint on Walls and Trim",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-fix-drywall-cracks",
+    "blog": "painting-walls",
+    "title": "How to Fix Cracks in Drywall So They Stay Fixed",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-winterize-a-lawn-mower",
+    "blog": "outdoor-garden",
+    "title": "How to Winterize a Lawn Mower for Storage",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-fix-a-leaning-fence-post",
+    "blog": "outdoor-garden",
+    "title": "How to Fix a Leaning Fence Post (Without Replacing It)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-fix-a-leaking-gutter",
+    "blog": "outdoor-garden",
+    "title": "How to Fix a Leaking Gutter (Seams, Holes, Corners)",
+    "figures": 0,
+    "steps": 6
   }
 ]

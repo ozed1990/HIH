@@ -1,0 +1,72 @@
+{
+  "blog_handle": "outdoor-garden",
+  "blog_title": "Outdoor & Garden",
+  "article": {
+    "title": "How to Fix a Leaning Fence Post (Without Replacing It)",
+    "handle": "how-to-fix-a-leaning-fence-post",
+    "summary": "Straighten a leaning fence post: dig out one side, push it plumb, brace it, and reset it in concrete, or add a steel post mender if the base has rotted.",
+    "tags": [
+      "Intermediate",
+      "Outdoor & Garden",
+      "Fencing",
+      "Weekend project"
+    ],
+    "body": "<p class=\"guide-intro\">A fence post leans when the soil around it softens or its concrete footing shifts. If the post itself is solid, you can straighten it and reset it in a weekend. If the base has rotted, a steel post mender driven beside it can save the post without tearing out the fence.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> call 811 at least a few days before digging so buried utility lines are marked. Wear gloves and eye protection when handling concrete.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Check the post</h3><p>Push a screwdriver into the post at ground level. If it sinks in easily, the base has rotted and you'll need a post mender or a new post. If the wood is solid, you can straighten and reset it.</p><p><strong>Done right:</strong> you know whether the post is solid or rotted at the base.</p></li>\n<li><h3>Dig out the leaning side</h3><p>Remove the fence panel screws on one side if they bind. Dig a hole about 1 ft wide next to the post on the side it's leaning away from, down to the bottom of the old footing. Break up and remove loose concrete chunks.</p><p><strong>Done right:</strong> there's room to push the post back to plumb.</p></li>\n<li><h3>Push it plumb and brace it</h3><p>Push the post upright until a 4-ft level reads plumb on two adjacent sides. Screw two 2x4 braces to the post at right angles, staking their other ends into the ground, to hold it in place.</p><p><strong>Done right:</strong> the post is plumb on two sides and braced so it can't move.</p></li>\n<li><h3>Fill with concrete</h3><p>Add 3 to 4 in of gravel in the hole for drainage, then pour fast-setting concrete mix into the hole and add water as the bag directs. Slope the top of the concrete away from the post so rain runs off.</p><p><strong>Done right:</strong> the hole is filled and the concrete is crowned away from the post.</p></li>\n<li><h3>Use a post mender for a rotted base</h3><p>If the base is rotted, drive a steel post mender into the ground tight against the post with a sledgehammer (use a driving cap if one comes with it), plumb the post, and fasten the mender to the post with the screws or bolts supplied.</p><p><strong>Done right:</strong> the mender is driven to its full depth and fastened to solid wood above the rot.</p></li>\n<li><h3>Let it cure and reattach</h3><p>Leave the braces in place for the curing time on the bag, at least 4 hours for fast-setting mix and preferably overnight. Then remove the braces and reattach any fence panels.</p><p><strong>Done right:</strong> the post stands plumb on its own and the fence is firm.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a fence contractor if:</strong> several posts are leaning, posts are rotted throughout, the fence is a tall privacy fence that catches a lot of wind, or the post is near buried utilities you can't avoid.</p></aside>\n<h2>FAQ</h2>\n<h3>Can you straighten a fence post without removing it?</h3><p>Yes, if the post is solid. Dig out one side, push it plumb, brace it and fill around it with concrete.</p>\n<h3>What causes fence posts to lean?</h3><p>Soft or wet soil, frost heave, a footing that was too shallow, wind load on the fence, or rot at the base of the post.</p>\n<h3>How long should concrete set before removing fence post braces?</h3><p>Fast-setting concrete is usually firm in about 4 hours, but leaving the braces overnight is safer, especially for privacy fences.</p>\n<h3>Do fence post menders work?</h3><p>Yes, for a post that&#x27;s sound above ground but rotted at the base. The steel mender is driven beside the post and fastened to it.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Intermediate"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "2–4 hours plus curing"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$20–$60"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Shovel or post hole digger\", \"4-ft level\", \"Two 2x4 braces about 6 ft long\", \"Drill/driver\", \"Sledgehammer (for a post mender)\", \"Wheelbarrow\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Fast-setting concrete mix (two 50-lb bags)\", \"Gravel\", \"3-in exterior screws\", \"Steel fence post mender (if the base is rotted)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=PeRcpepb0rc"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "If the post is solid, dig a hole beside it on the side it leans away from, push it plumb, and brace it with two 2x4s. Add 3 to 4 in of gravel, fill the hole with fast-setting concrete, and leave the braces at least 4 hours. For a rotted base, drive a steel post mender beside it."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Straighten a leaning fence post: dig out one side, push it plumb, brace it, and reset it in concrete, or add a steel post mender if the base has rotted."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-fix-a-leaning-fence-post-hero"
+}

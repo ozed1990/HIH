@@ -1,0 +1,72 @@
+{
+  "blog_handle": "painting-walls",
+  "blog_title": "Painting & Walls",
+  "article": {
+    "title": "How to Fix Cracks in Drywall So They Stay Fixed",
+    "handle": "how-to-fix-drywall-cracks",
+    "summary": "Repair drywall cracks that keep coming back: open the crack, embed paper or mesh tape in joint compound, feather two coats, sand and paint.",
+    "tags": [
+      "Beginner",
+      "Painting & Walls",
+      "Drywall",
+      "Weekend project"
+    ],
+    "body": "<p class=\"guide-intro\">Hairline cracks over doors, windows and seams are common as houses settle and dry out. Filling them with spackle alone usually fails because the crack keeps moving. Bridging the crack with tape in joint compound makes a repair that flexes with the wall and stays hidden.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> wear a dust mask when sanding joint compound. Large, wide or diagonal cracks that keep growing, or cracks with doors that stick, can signal structural movement; have them checked before cosmetic repair.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Open and clean the crack</h3><p>Run a utility knife along the crack to remove loose paper and crumbling compound, cutting a shallow V-groove. Brush out the dust.</p><p><strong>Done right:</strong> the crack is clean, with no loose edges.</p></li>\n<li><h3>Embed tape over the crack</h3><p>Spread a thin layer of joint compound about 4 in wide over the crack with a 6-in knife. Press paper tape into it, centered on the crack, and smooth it with the knife to squeeze out excess compound and air. With self-adhesive mesh tape, apply the tape first and spread compound over it.</p><p><strong>Done right:</strong> the tape is flat and fully stuck, with no bubbles or dry spots underneath.</p></li>\n<li><h3>Apply a thin cover coat</h3><p>Spread a thin coat of compound over the tape and let it dry completely, usually overnight for premixed compound. Setting-type compound dries faster, in the time printed on the bag.</p><p><strong>Done right:</strong> the tape is covered and the coat is dry and hard.</p></li>\n<li><h3>Feather a wide finish coat</h3><p>Knock off any ridges with the knife, then apply a second coat with a 10-in knife, spreading it 2 to 3 in wider than the first on each side. Press harder on the outer edge of the knife to feather it thin.</p><p><strong>Done right:</strong> the edges taper out to nothing.</p></li>\n<li><h3>Sand smooth</h3><p>When it's dry, sand lightly with a fine sanding sponge until you can't feel the edges of the repair. Shine a flashlight along the wall to spot ridges or low spots; add a thin skim coat if needed.</p><p><strong>Done right:</strong> the repair is invisible under a raking light.</p></li>\n<li><h3>Prime and paint</h3><p>Prime the repair so the paint doesn't flash (look dull) over the compound, then paint the wall, ideally corner to corner for a perfect match.</p><p><strong>Done right:</strong> the repair can't be seen once painted.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a contractor or structural engineer if:</strong> cracks are wider than about 1/4 in, run diagonally from door or window corners and keep growing, show up suddenly in several rooms, or come with sloping floors or doors that suddenly stick.</p></aside>\n<h2>FAQ</h2>\n<h3>Why do drywall cracks keep coming back?</h3><p>Because the crack moves with the house and a stiff filler like spackle can&#x27;t flex. Tape embedded in joint compound bridges the crack and holds the repair together.</p>\n<h3>Should I use mesh or paper tape for drywall cracks?</h3><p>Both work. Paper tape is stronger for cracks that move; mesh tape is easier for beginners but should be covered with setting-type compound for the best strength.</p>\n<h3>Are cracks in drywall normal?</h3><p>Small hairline cracks at seams and above doors and windows are common as houses settle. Wide, growing or diagonal cracks should be checked.</p>\n<h3>Can I just caulk a drywall crack?</h3><p>Caulk can hide a crack in a corner where walls meet, but on a flat wall it shows through paint and collects dirt. Tape and joint compound give a better repair.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "1 hour work over 1–2 days"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$15–$30"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Utility knife\", \"6-in and 10-in taping knives\", \"Mud pan\", \"Sanding sponge (fine)\", \"Dust mask\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Joint compound (premixed all-purpose or setting-type)\", \"Paper drywall tape or self-adhesive mesh tape\", \"Primer\", \"Paint\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=tY_iKmrCeFs"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Cut a shallow V along the crack and clean it. Bed paper or mesh tape in a 4-in-wide layer of joint compound, cover it with a thin coat, then feather a wider second coat with a 10-in knife. Sand smooth, prime and paint. Tape lets the repair flex so the crack doesn't return."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Repair drywall cracks that keep coming back: open the crack, embed paper or mesh tape in joint compound, feather two coats, sand and paint."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-fix-drywall-cracks-hero"
+}

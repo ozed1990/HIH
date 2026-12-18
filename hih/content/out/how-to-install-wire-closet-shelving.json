@@ -1,0 +1,72 @@
+{
+  "blog_handle": "storage",
+  "blog_title": "Storage & Organization",
+  "article": {
+    "title": "How to Install Wire Closet Shelving",
+    "handle": "how-to-install-wire-closet-shelving",
+    "summary": "Install wire closet shelving that holds: mark a level line, set the back clips into studs or anchors, hang the shelf, and add end brackets and braces.",
+    "tags": [
+      "Beginner",
+      "Storage & Organization",
+      "Closets",
+      "Under 2 hours"
+    ],
+    "body": "<p class=\"guide-intro\">Ventilated wire shelving is inexpensive, easy to cut to size, and lets air circulate in a closet. Its strength depends on the back clips and the braces, so this guide focuses on anchoring them well. Standard heights are about 84 in for a single shelf with a hanging rod, or 42 in and 84 in for a double-hang closet.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> check for wires and pipes with the stud finder before drilling, wear safety glasses when cutting wire shelving, and cap the cut ends so they don't scratch.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Mark the shelf height</h3><p>Decide on the shelf height and mark it on the back wall. Draw a level line across the back wall and onto both side walls with a 4-ft level. Mark the studs along the line with a stud finder.</p><p><strong>Done right:</strong> a level line runs around the closet with the studs marked.</p></li>\n<li><h3>Cut the shelf to length</h3><p>Measure the back wall and subtract about 1 in so the shelf slips in easily. Cut the shelf with a hacksaw or bolt cutter, cutting close to a cross wire, and push end caps onto the cut ends.</p><p><strong>Done right:</strong> the shelf fits between the side walls with a little room to spare.</p></li>\n<li><h3>Install the back clips</h3><p>Install back wall clips along the line about every 10 to 12 in, so the shelf's top back wire will sit in them. Screw clips into studs where they land, and use the anchors made for wire shelving everywhere else.</p><p><strong>Done right:</strong> the clips are level and firmly fastened.</p></li>\n<li><h3>Hang the shelf and add end brackets</h3><p>Snap the shelf's back wire into the clips. Attach an end bracket on each side wall so it supports the end of the shelf at the same height.</p><p><strong>Done right:</strong> the shelf sits level and both ends rest on brackets.</p></li>\n<li><h3>Add support braces</h3><p>Install angled support braces from the front of the shelf down to the back wall, about every 3 ft and into studs where possible. Braces stop the front edge from sagging under load.</p><p><strong>Done right:</strong> the shelf doesn't dip when you press down on the front edge.</p></li>\n<li><h3>Load it gradually</h3><p>Hang clothes on the rod part of the shelf or on a separate rod, and keep heavy boxes near the braces. Check the clips after a week of use and tighten any screws that have loosened.</p><p><strong>Done right:</strong> the shelf holds your things without sagging or pulling away from the wall.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a handyman or closet installer if:</strong> the walls are plaster or masonry and the anchors won't hold, you want a full custom system, or the closet is large and you'd rather have it designed.</p></aside>\n<h2>FAQ</h2>\n<h3>How high should closet wire shelving be?</h3><p>About 84 in from the floor for a single shelf with hanging space, or about 42 in and 84 in for a double-hang closet.</p>\n<h3>How far apart should wire shelf clips be?</h3><p>About every 10 to 12 in along the back wall, with braces about every 3 ft.</p>\n<h3>Do wire closet shelves need to go into studs?</h3><p>Not every clip, but use studs wherever they land and use anchors made for wire shelving elsewhere. Braces are best fastened into studs.</p>\n<h3>How do you cut wire shelving?</h3><p>With a hacksaw or bolt cutter, cutting close to a cross wire, then cap the cut ends.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "1–2 hours"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$40–$120"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Stud finder\", \"4-ft level\", \"Tape measure\", \"Pencil\", \"Drill/driver with bits\", \"Hacksaw or bolt cutter\", \"Hammer\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Wire shelving cut to length (or a kit)\", \"Back wall clips\", \"End brackets\", \"Support braces\", \"Drywall anchors made for wire shelving\", \"Shelf end caps\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=9I-pfESyvu8"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Draw a level line at the shelf height, about 84 in for a single shelf, and mark the studs. Install back clips every 10 to 12 in, into studs where possible and wire-shelf anchors elsewhere. Snap the cut shelf into the clips, add end brackets, and install support braces about every 3 ft."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install wire closet shelving that holds: mark a level line, set the back clips into studs or anchors, hang the shelf, and add end brackets and braces."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-install-wire-closet-shelving-hero"
+}

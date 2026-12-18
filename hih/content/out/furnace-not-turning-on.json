@@ -1,0 +1,72 @@
+{
+  "blog_handle": "maintenance",
+  "blog_title": "Home Maintenance",
+  "article": {
+    "title": "Furnace Not Turning On? Safe Checks Before You Call",
+    "handle": "furnace-not-turning-on",
+    "summary": "Furnace won't start? Check the thermostat, power switch, breaker, filter, door panel, condensate drain and error lights before calling an HVAC tech.",
+    "tags": [
+      "Beginner",
+      "Home Maintenance",
+      "Heating",
+      "Troubleshooting"
+    ],
+    "body": "<p class=\"guide-intro\">Many no-heat calls turn out to be a thermostat setting, a switched-off power switch, a tripped breaker or a clogged filter. This guide covers the safe checks you can do on a typical gas or electric forced-air furnace before you call for service. It doesn't involve opening the burner or gas controls.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> if you smell gas, don't touch any switches; leave the house and call your gas utility or 911 from outside. Don't remove burner covers or adjust gas valves. If a carbon monoxide alarm sounds, leave and call for help.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Check the thermostat</h3><p>Set the thermostat to <strong>Heat</strong> and at least 5°F above the room temperature. Replace the batteries if the display is blank or shows a low-battery warning. On a smart thermostat, check that it isn't in an away or schedule mode.</p><p><strong>Done right:</strong> the thermostat is on Heat and calling for heat.</p></li>\n<li><h3>Check the furnace power switch</h3><p>Near the furnace there's usually a light-switch-style power switch, often on the wall or on the furnace itself. It's easy to bump off by mistake. Make sure it's on.</p><p><strong>Done right:</strong> the furnace power switch is on.</p></li>\n<li><h3>Check the breaker</h3><p>Look at the breaker labeled furnace or heat in the panel. If it's tripped, turn it fully off and back on. If it trips again, leave it off and call a technician.</p><p><strong>Done right:</strong> the furnace breaker is on and stays on.</p></li>\n<li><h3>Replace a dirty filter</h3><p>A clogged filter can make the furnace overheat and shut itself off. Slide out the filter, and if it's gray and dusty, replace it with one the same size, with the airflow arrow pointing toward the furnace.</p><p><strong>Done right:</strong> a clean filter is in, arrow pointing toward the furnace.</p></li>\n<li><h3>Check the door panel and condensate drain</h3><p>Most furnaces won't run if the front panel isn't seated, because it presses a safety switch. Make sure it's snapped on. On a high-efficiency furnace (white plastic vent pipes), a full condensate pump or clogged drain line also stops it; empty the pump reservoir or clear the drain tube if you can see a clog.</p><p><strong>Done right:</strong> the panel is fully closed and the condensate drain is flowing.</p></li>\n<li><h3>Read the error light</h3><p>Many furnaces have a small window on the lower panel with a blinking status light. Count the blinks and compare them to the code chart on the inside of the panel door. Take a photo for the technician.</p><p><strong>Done right:</strong> you've noted the error code, or the furnace has started.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call an HVAC technician if:</strong> the furnace still won't start after these checks, a breaker keeps tripping, the error code points to the igniter, flame sensor, pressure switch or gas valve, you hear banging or smell burning, or it's more than about 15 years old and failing often.</p></aside>\n<h2>FAQ</h2>\n<h3>Why is my furnace not turning on?</h3><p>The most common causes are a thermostat setting or dead batteries, a switched-off power switch, a tripped breaker, a clogged filter, a loose door panel or a full condensate drain.</p>\n<h3>Where is the furnace reset button?</h3><p>Many modern furnaces don&#x27;t have one; turning the power switch off for 30 seconds and back on resets the control board. Some older units have a reset on the blower motor; don&#x27;t press it repeatedly.</p>\n<h3>Can a dirty filter stop a furnace from working?</h3><p>Yes. Restricted airflow makes the furnace overheat, and a safety switch shuts the burners off.</p>\n<h3>Is it safe to restart a furnace myself?</h3><p>Checking the thermostat, power, breaker, filter and panel is safe. Don&#x27;t open burner compartments or work on gas controls; call a technician for those.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "15–45 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$30"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Flashlight\", \"Fresh thermostat batteries\", \"Phone (to photograph the error light)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Replacement furnace filter (correct size)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=Bi76q0TzoW8"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Set the thermostat to Heat at least 5°F above room temperature and replace its batteries. Then make sure the furnace power switch and breaker are on, replace a dirty filter, check that the front panel is seated and the condensate drain is clear, and read the blinking error light before calling a technician."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Furnace won't start? Check the thermostat, power switch, breaker, filter, door panel, condensate drain and error lights before calling an HVAC tech."
+    }
+  ],
+  "media": [],
+  "hero_slot": "furnace-not-turning-on-hero"
+}

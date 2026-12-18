@@ -1,0 +1,72 @@
+{
+  "blog_handle": "storage",
+  "blog_title": "Storage & Organization",
+  "article": {
+    "title": "How to Install an Overhead Garage Storage Rack",
+    "handle": "how-to-install-overhead-garage-storage",
+    "summary": "Add ceiling storage in the garage: find the joists, check door clearance, lag the rack into joists, level it, and load it within its weight rating.",
+    "tags": [
+      "Intermediate",
+      "Storage & Organization",
+      "Garage",
+      "Half day"
+    ],
+    "body": "<p class=\"guide-intro\">An overhead rack uses the empty space above the garage door or car hood for bins you don't need often. It's only as strong as its connection to the ceiling joists, so this guide focuses on finding them and fastening the rack correctly. A helper makes the job much safer.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> fasten every bracket into the center of a ceiling joist or truss, never into drywall alone. Keep the rack clear of the garage door, opener, rails and springs when the door is open. Don't exceed the weight rating, and don't store people or heavy tools you'll need often overhead.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Choose the spot and check clearance</h3><p>Open the garage door and measure from the ceiling to the top of the door and its rails. Pick a rack height that leaves a few inches of clearance and stays out of the opener's path. Check that your car's hood or roof rack clears it too.</p><p><strong>Done right:</strong> you know where the rack goes and how far it can hang down.</p></li>\n<li><h3>Find and mark the joists</h3><p>Use a stud finder to locate the ceiling joists or trusses, usually 16 or 24 in apart, and confirm with a small test hole. Snap chalk lines along the centers of the joists you'll use.</p><p><strong>Done right:</strong> the centerlines of at least two joists are marked where the brackets will go.</p></li>\n<li><h3>Mark and drill pilot holes</h3><p>Lay out the ceiling brackets on the chalk lines following the kit's spacing. Drill pilot holes the diameter the instructions specify, centered in the joists.</p><p><strong>Done right:</strong> every pilot hole is centered in a joist.</p></li>\n<li><h3>Fasten the ceiling brackets</h3><p>Drive the lag screws through the brackets into the joists with an impact driver or socket wrench until they're snug. Don't overtighten and strip the wood.</p><p><strong>Done right:</strong> every bracket is tight against the ceiling and doesn't move.</p></li>\n<li><h3>Attach the uprights and platform</h3><p>Attach the vertical uprights to the ceiling brackets at your chosen height, then lift the platform frame and grid into place with a helper and bolt them on.</p><p><strong>Done right:</strong> all bolts are tight and the frame is square.</p></li>\n<li><h3>Level and load</h3><p>Check the rack with a level in both directions and adjust the uprights if needed. Load it with lighter bins first and spread the weight evenly, staying under the kit's rating.</p><p><strong>Done right:</strong> the rack is level, solid, and loaded within its rating.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Hire a pro if:</strong> you can't confirm where the joists or trusses are, the garage ceiling is finished with no access, the rack would hang over the car or door path with little clearance, or you want to store very heavy items.</p></aside>\n<h2>FAQ</h2>\n<h3>How much weight can an overhead garage rack hold?</h3><p>It depends on the kit, often several hundred pounds, but only when every bracket is lagged into a joist. Always follow the rating on your kit.</p>\n<h3>Can you install a garage ceiling rack on trusses?</h3><p>Usually yes, by fastening to the bottom chords of the trusses as the kit directs. Don&#x27;t cut or notch trusses.</p>\n<h3>How low should an overhead garage rack hang?</h3><p>Low enough to reach, but with a few inches of clearance above the open garage door, its rails and the opener.</p>\n<h3>What should I store on an overhead garage rack?</h3><p>Seasonal items in light, labeled bins, such as holiday decorations, camping gear and off-season clothes.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Intermediate"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "2–4 hours"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$100–$250"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Stud finder\", \"Sturdy ladder (two if you have a helper)\", \"Drill/driver\", \"Impact driver or socket wrench\", \"Tape measure\", \"Chalk line\", \"4-ft level\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Overhead garage storage rack kit\", \"Lag screws supplied with the kit\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=SHAn3S3ViRo"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Measure clearance above the open garage door and opener, then find the ceiling joists with a stud finder and mark their centers. Lag every ceiling bracket into the center of a joist, attach the uprights and platform with a helper, level the rack, and load it within the kit's weight rating."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Add ceiling storage in the garage: find the joists, check door clearance, lag the rack into joists, level it, and load it within its weight rating."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-install-overhead-garage-storage-hero"
+}

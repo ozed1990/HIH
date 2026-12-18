@@ -1,0 +1,72 @@
+{
+  "blog_handle": "maintenance",
+  "blog_title": "Home Maintenance",
+  "article": {
+    "title": "No Hot Water? How to Troubleshoot Your Water Heater",
+    "handle": "no-hot-water",
+    "summary": "No hot water? Check the breaker or gas supply, the pilot or ignition status, the reset button on electric heaters, and the settings before calling a pro.",
+    "tags": [
+      "Beginner",
+      "Home Maintenance",
+      "Water Heater",
+      "Troubleshooting"
+    ],
+    "body": "<p class=\"guide-intro\">When the hot water stops, the cause is often simple: a tripped breaker or high-temperature cutoff on an electric heater, or a pilot or ignition problem on a gas one. This guide covers the safe checks for standard tank water heaters. Follow the instructions on the label on your heater for anything to do with the pilot.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> if you smell gas, don't touch any switches or light anything; leave the house and call your gas utility or 911 from outside. On an electric heater, turn off the breaker before you remove any access cover, and never touch the wiring or elements with the power on. Water at the drain valve and relief valve can scald.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Identify gas or electric</h3><p>A gas water heater has a gas line with a shut-off valve and a vent pipe on top. An electric one has a thick electric cable on top and no vent. The checks are different for each.</p><p><strong>Done right:</strong> you know which type you have.</p></li>\n<li><h3>Electric: check the breaker</h3><p>Look for the water heater breaker (usually a double breaker) in the panel. If it's tripped, turn it fully off and back on, then wait about an hour for water to heat. If it trips again, leave it off and call a pro.</p><p><strong>Done right:</strong> the breaker is on and stays on.</p></li>\n<li><h3>Electric: press the reset button</h3><p>With the breaker <strong>off</strong>, remove the upper access panel and fold back the insulation. Confirm no power with a non-contact tester, then press the red reset button on the upper thermostat firmly. Close everything up and turn the breaker back on.</p><p><strong>Done right:</strong> the reset clicked, the cover is back on and the breaker is on. If it trips again, a thermostat or element has failed.</p></li>\n<li><h3>Gas: check the gas supply and status</h3><p>Make sure the gas valve on the supply line is open (handle in line with the pipe) and that other gas appliances work. On many newer heaters, a status light on the gas control blinks a code; compare it with the chart on the label.</p><p><strong>Done right:</strong> gas is on and you've noted any status code.</p></li>\n<li><h3>Gas: relight the pilot only by the label</h3><p>If your heater has a standing pilot and it's out, follow the lighting instructions on the heater's label exactly, step by step. If the pilot won't stay lit after you release the button, the thermocouple or flame sensor is likely bad. Many newer heaters have electronic ignition and no manual pilot at all.</p><p><strong>Done right:</strong> the pilot stays lit and the burner comes on, or you know it needs service.</p></li>\n<li><h3>Check the temperature setting</h3><p>Make sure the thermostat dial or control is set to about 120°F (often marked \"hot\" or a point between low and high on gas models). Someone may have turned it down to vacation mode.</p><p><strong>Done right:</strong> the setting is at about 120°F.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a licensed plumber or water heater technician if:</strong> the breaker or reset trips again, the pilot won't stay lit, you smell gas, water is leaking from the tank, the relief valve is dripping, or the heater is 10 to 12 years old or more.</p></aside>\n<h2>FAQ</h2>\n<h3>Why do I suddenly have no hot water?</h3><p>On an electric heater, usually a tripped breaker or high-temperature cutoff. On a gas heater, usually a pilot or ignition problem, or the gas supply is off.</p>\n<h3>Where is the reset button on a water heater?</h3><p>On electric water heaters, it&#x27;s a red button on the upper thermostat, behind the upper access panel. Turn off the breaker before you open the panel.</p>\n<h3>How long does it take a water heater to heat up?</h3><p>A typical tank takes about 30 to 60 minutes for gas and about 1 to 2 hours for electric to recover fully.</p>\n<h3>What temperature should a water heater be set to?</h3><p>About 120°F is a common recommendation for safety and efficiency.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "15–45 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Flashlight\", \"Screwdriver\", \"Non-contact voltage tester\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=R6bi4_SZNfw"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "On an electric water heater, reset the breaker, then with the breaker off press the red reset button behind the upper access panel. On a gas heater, check that the gas is on and relight the pilot only by the label instructions. Set the temperature to about 120°F. Call a pro if it trips again."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "No hot water? Check the breaker or gas supply, the pilot or ignition status, the reset button on electric heaters, and the settings before calling a pro."
+    }
+  ],
+  "media": [],
+  "hero_slot": "no-hot-water-hero"
+}

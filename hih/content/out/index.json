@@ -775,5 +775,47 @@
     "title": "How to Fix a Leaking Gutter (Seams, Holes, Corners)",
     "figures": 0,
     "steps": 6
+  },
+  {
+    "handle": "how-to-install-wire-closet-shelving",
+    "blog": "storage",
+    "title": "How to Install Wire Closet Shelving",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-install-overhead-garage-storage",
+    "blog": "storage",
+    "title": "How to Install an Overhead Garage Storage Rack",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "furnace-not-turning-on",
+    "blog": "maintenance",
+    "title": "Furnace Not Turning On? Safe Checks Before You Call",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "no-hot-water",
+    "blog": "maintenance",
+    "title": "No Hot Water? How to Troubleshoot Your Water Heater",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-prevent-ice-dams",
+    "blog": "maintenance",
+    "title": "How to Prevent Ice Dams on Your Roof",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-unclog-a-shower-drain",
+    "blog": "plumbing",
+    "title": "How to Unclog a Shower Drain Without Chemicals",
+    "figures": 0,
+    "steps": 6
   }
 ]

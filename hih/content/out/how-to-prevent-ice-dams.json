@@ -1,0 +1,72 @@
+{
+  "blog_handle": "maintenance",
+  "blog_title": "Home Maintenance",
+  "article": {
+    "title": "How to Prevent Ice Dams on Your Roof",
+    "handle": "how-to-prevent-ice-dams",
+    "summary": "Stop ice dams before they form: rake snow off the roof edge from the ground, keep gutters clear, seal attic air leaks, and add insulation and ventilation.",
+    "tags": [
+      "Beginner",
+      "Home Maintenance",
+      "Seasonal",
+      "Roof"
+    ],
+    "body": "<p class=\"guide-intro\">An ice dam forms when heat from the house melts snow on the upper roof and the water refreezes at the colder roof edge. The ridge of ice traps more water, which can back up under shingles and leak into walls and ceilings. The lasting fix is keeping the roof deck cold; snow removal is the short-term help.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> don't climb on a snowy or icy roof, and don't chip ice with a hammer or shovel; it damages shingles. Use a roof rake only from the ground, away from power lines. In the attic, step only on joists and wear a dust mask.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Rake snow off the roof edge</h3><p>After each heavy snowfall, use a roof rake from the ground to pull snow off the lowest 3 to 4 ft of the roof. Less snow at the edge means less meltwater to refreeze. Pull gently so you don't scrape the shingles.</p><p><strong>Done right:</strong> the bottom few feet of the roof are clear of deep snow.</p></li>\n<li><h3>Keep gutters and downspouts clear</h3><p>Clean the gutters before winter so meltwater can drain. Make sure downspouts aren't frozen or blocked at the bottom.</p><p><strong>Done right:</strong> gutters are empty and downspouts drain freely.</p></li>\n<li><h3>Find the attic heat leaks</h3><p>On a cold day, look in the attic for gaps where warm air rises from the house: around the attic hatch, recessed lights, plumbing and electrical penetrations, the chimney chase and the tops of interior walls. Dirty insulation and frost on the roof sheathing often mark the spots.</p><p><strong>Done right:</strong> you've marked the main air leaks into the attic.</p></li>\n<li><h3>Seal the air leaks</h3><p>Seal small gaps around pipes and wires with low-expansion spray foam or caulk. Around chimneys and flues, use only sheet metal and high-temperature sealant, keeping insulation the required distance away. Weatherstrip and insulate the attic hatch.</p><p><strong>Done right:</strong> the main leaks are sealed and the hatch closes tight against weatherstripping.</p></li>\n<li><h3>Check insulation and ventilation</h3><p>Measure the depth of attic insulation; many cold-climate homes need around 16 in or more (about R-49). Make sure soffit vents aren't blocked by insulation (use baffles) and that ridge or roof vents are open, so cold air can flow under the roof deck.</p><p><strong>Done right:</strong> insulation is deep and even, and air can flow from soffit to ridge.</p></li>\n<li><h3>Melt a channel in an emergency</h3><p>If an ice dam has already formed and water is leaking, fill a leg of old pantyhose with calcium chloride ice melt and lay it across the ice dam, so it melts a channel for water to drain. Don't use rock salt, which harms shingles, gutters and plants.</p><p><strong>Done right:</strong> water drains through the channel instead of backing up.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a roofing or ice dam removal pro if:</strong> water is leaking inside, the ice dam is large or on a second-story roof, or you need it removed (pros use low-pressure steam). An energy auditor or insulation contractor can find and fix attic leaks for a lasting solution.</p></aside>\n<h2>FAQ</h2>\n<h3>What causes ice dams?</h3><p>Heat escaping into the attic warms the roof and melts snow, and the water refreezes at the colder roof edge, building a ridge of ice.</p>\n<h3>Do heat cables prevent ice dams?</h3><p>They can keep a drainage path open in problem spots, but they don&#x27;t fix the cause. Sealing attic air leaks and adding insulation is the long-term fix.</p>\n<h3>Should I remove ice dams myself?</h3><p>Don&#x27;t chip or hammer them; that damages the roof. Use a roof rake on the snow and a calcium chloride channel in an emergency, and hire a pro with steam equipment for removal.</p>\n<h3>Can gutters cause ice dams?</h3><p>Gutters don&#x27;t cause them, but clogged gutters make them worse because meltwater has nowhere to go.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "1–4 hours"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$40–$300"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Roof rake with telescoping handle\", \"Flashlight\", \"Caulk gun\", \"Tape measure\", \"Dust mask and gloves (for the attic)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Fire-rated caulk or foam (around flues: high-temperature sealant)\", \"Low-expansion spray foam\", \"Weatherstripping for the attic hatch\", \"Calcium chloride ice melt (not rock salt)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=5AGU5wDO0cw"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Keep the roof edge cold and clear: rake snow off the lowest 3 to 4 ft of roof from the ground, keep gutters clean, seal attic air leaks around the hatch, lights and pipes, and add insulation to about R-49 with open soffit vents. Never chip ice; use calcium chloride in an emergency."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop ice dams before they form: rake snow off the roof edge from the ground, keep gutters clear, seal attic air leaks, and add insulation and ventilation."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-prevent-ice-dams-hero"
+}

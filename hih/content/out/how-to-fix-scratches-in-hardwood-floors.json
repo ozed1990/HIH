@@ -1,0 +1,72 @@
+{
+  "blog_handle": "flooring",
+  "blog_title": "Flooring",
+  "article": {
+    "title": "How to Fix Scratches in Hardwood Floors",
+    "handle": "how-to-fix-scratches-in-hardwood-floors",
+    "summary": "Fix hardwood floor scratches by depth: clean them, hide surface scuffs with a marker or wax stick, fill deep gouges with wood filler, and refinish a spot.",
+    "tags": [
+      "Beginner",
+      "Flooring",
+      "Repair",
+      "Under 1 hour"
+    ],
+    "body": "<p class=\"guide-intro\">How you fix a hardwood scratch depends on how deep it goes. A scratch only in the finish disappears with a cleaner or touch-up; a scratch into the wood needs color; a deep gouge needs filler. This guide covers all three, using products from any hardware store.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> ventilate the room when using finishes and fillers, and test every product on a hidden spot first, such as inside a closet.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Clean the scratch</h3><p>Clean the area with a hardwood floor cleaner and a soft cloth, and let it dry. Dirt in a scratch makes it look worse than it is.</p><p><strong>Done right:</strong> the area is clean and dry.</p></li>\n<li><h3>Check how deep it is</h3><p>Run a fingernail across the scratch. If your nail doesn't catch, the scratch is only in the finish. If it catches but the wood is the same color, it's a light scratch into the wood. If you see lighter raw wood or a dent, it's a deep scratch or gouge.</p><p><strong>Done right:</strong> you know whether it's a finish scratch, a light scratch or a gouge.</p></li>\n<li><h3>Hide finish scratches</h3><p>For scuffs in the finish, rub a little floor polish or a scratch-concealing floor product along the scratch with a soft cloth. Buff it out in the direction of the grain.</p><p><strong>Done right:</strong> the scuff blends in from a standing height.</p></li>\n<li><h3>Color light scratches</h3><p>For scratches that show light wood, choose a stain marker or wax filler stick that matches the floor, or is one shade darker. Draw along the scratch, wipe off the excess right away, and buff.</p><p><strong>Done right:</strong> the scratch is the same color as the surrounding boards.</p></li>\n<li><h3>Fill deep gouges</h3><p>Press color-matched wood filler into the gouge with a plastic putty knife, overfilling it slightly. When it's dry, sand it flush with 220-grit sandpaper, working only on the filled spot.</p><p><strong>Done right:</strong> the filled spot is smooth and level with the board.</p></li>\n<li><h3>Seal the repair</h3><p>Brush a thin coat of floor finish in the same sheen as your floor over the filled area with a small foam brush, feathering the edges. Let it dry fully before walking on it.</p><p><strong>Done right:</strong> the repair has the same sheen as the rest of the floor.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a flooring pro if:</strong> scratches cover a large area, the finish is worn through to bare wood in traffic paths, or boards are cracked or water-damaged. A screen-and-recoat or full refinish may be better than spot repairs.</p></aside>\n<h2>FAQ</h2>\n<h3>How do you fix deep scratches in hardwood floors?</h3><p>Fill the gouge with color-matched wood filler, sand it flush with fine sandpaper when dry, and seal it with floor finish in the same sheen.</p>\n<h3>Do walnuts really fix scratches in hardwood floors?</h3><p>Rubbing a walnut can darken a light scratch in some woods because of its oils, but a stain marker or wax filler stick gives a more reliable color match.</p>\n<h3>Can you fix scratches on engineered hardwood?</h3><p>Yes, with the same markers, wax sticks and fillers. Engineered floors have a thin wood layer, so avoid heavy sanding.</p>\n<h3>How can I prevent scratches on hardwood floors?</h3><p>Put felt pads on furniture legs, use mats at entrances, and keep pets&#x27; nails trimmed. Sweep often so grit doesn&#x27;t scratch the finish.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "30–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$10–$30"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Soft cloths\", \"Plastic putty knife\", \"Fine sandpaper (220-grit)\", \"Small foam brush\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Hardwood floor cleaner\", \"Wood stain markers or wax filler sticks\", \"Color-matched wood filler\", \"Floor finish in the same sheen (polyurethane)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=A_6Z-yHABq8"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Clean the scratch, then test its depth with a fingernail. Buff finish-only scuffs with floor polish, color light scratches with a matching stain marker or wax stick, and fill deep gouges with color-matched wood filler sanded with 220-grit paper. Seal filled spots with floor finish in the same sheen."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix hardwood floor scratches by depth: clean them, hide surface scuffs with a marker or wax stick, fill deep gouges with wood filler, and refinish a spot."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-fix-scratches-in-hardwood-floors-hero"
+}

@@ -1,0 +1,72 @@
+{
+  "blog_handle": "flooring",
+  "blog_title": "Flooring",
+  "article": {
+    "title": "How to Remove Carpet and Padding (DIY)",
+    "handle": "how-to-remove-carpet",
+    "summary": "Remove old carpet yourself: cut it into strips, roll it up, pull the padding and staples, and decide whether to keep or pull the tack strips.",
+    "tags": [
+      "Beginner",
+      "Flooring",
+      "Demolition",
+      "Half day"
+    ],
+    "body": "<p class=\"guide-intro\">Pulling up carpet is a satisfying weekend job that needs only hand tools. Cutting it into strips makes it light enough to carry, and the padding and staples come up next. This guide also covers the tack strips around the edge, which you keep for new carpet or remove for hard flooring.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> wear gloves, knee pads and a dust mask: tack strips have sharp nails, and old carpet and pad are dusty. If the home was built before 1980 and you find sheet vinyl or tile under the carpet, don't sand, scrape or break it until it's tested for asbestos.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Clear the room and remove the trim</h3><p>Move out the furniture and take the doors off their hinges if they swing over the carpet. If you're installing hard flooring, pry off the baseboards gently with a flat pry bar and number them so they go back in the same place.</p><p><strong>Done right:</strong> the room is empty and the carpet edges are exposed.</p></li>\n<li><h3>Pull up a corner</h3><p>Grab a corner of the carpet with pliers and pull it up off the tack strip. Work along the wall, lifting the edge free all the way around the room.</p><p><strong>Done right:</strong> the carpet is loose from the tack strips around the edges.</p></li>\n<li><h3>Cut it into strips and roll them</h3><p>Fold the carpet back and cut it from the back side into strips about 3 ft wide with a sharp utility knife. Roll each strip tightly and wrap it with duct tape so it's easy to carry. Change blades often.</p><p><strong>Done right:</strong> the carpet is in tight, taped rolls you can carry out.</p></li>\n<li><h3>Remove the padding</h3><p>Pull up the foam padding; it's usually stapled to wood floors or glued to concrete. Cut it into sections, roll it up and bag it.</p><p><strong>Done right:</strong> the padding is gone, leaving staples or glue spots behind.</p></li>\n<li><h3>Pull the staples</h3><p>On a wood subfloor, pull every staple left by the padding with pliers or a floor scraper. Run your hand (in a glove) across the floor to find the ones you missed.</p><p><strong>Done right:</strong> the floor is smooth, with no staples sticking up.</p></li>\n<li><h3>Keep or remove the tack strips</h3><p>If new carpet is going in, leave the tack strips in place if they're solid. For hard flooring, pry them up with a flat bar and hammer, working from the nails, and drop them straight into a box so no one steps on them.</p><p><strong>Done right:</strong> the tack strips are either intact for new carpet or completely removed.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a pro if:</strong> you find old sheet vinyl or 9-in tiles under the carpet in a pre-1980 home (test for asbestos first), the subfloor is rotted or water-damaged, or you have a large job and want the carpet hauled away.</p></aside>\n<h2>FAQ</h2>\n<h3>How long does it take to remove carpet from a room?</h3><p>About 2 to 4 hours for a typical bedroom, including the padding, staples and tack strips.</p>\n<h3>Should I remove tack strips before installing new carpet?</h3><p>Not if they&#x27;re in good shape and the new carpet is going in the same way. Remove them for hardwood, laminate, vinyl or tile.</p>\n<h3>How do I get rid of old carpet?</h3><p>Roll and tape it into small rolls; many trash services take a limited amount each week. Otherwise, use a bulk pickup or a dumpster, or ask the new flooring installer to haul it away.</p>\n<h3>Is it hard to remove carpet yourself?</h3><p>No. It&#x27;s mostly cutting, pulling and lifting. The hardest parts are the staples and the tack strips.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "2–4 hours per room"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$30"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Utility knife with extra blades\", \"Pliers\", \"Flat pry bar\", \"Hammer\", \"Floor scraper\", \"Work gloves\", \"Knee pads\", \"Dust mask\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Duct tape\", \"Heavy-duty trash bags\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=fxqKs7S3wBE"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Pull a corner of the carpet off the tack strip with pliers, free the edges, and cut it from the back into 3-ft strips you can roll and tape. Pull up the padding, remove every staple, then keep the tack strips for new carpet or pry them up for hard flooring. Wear gloves and knee pads."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Remove old carpet yourself: cut it into strips, roll it up, pull the padding and staples, and decide whether to keep or pull the tack strips."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-remove-carpet-hero"
+}

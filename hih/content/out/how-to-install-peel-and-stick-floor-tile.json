@@ -1,0 +1,72 @@
+{
+  "blog_handle": "flooring",
+  "blog_title": "Flooring",
+  "article": {
+    "title": "How to Install Peel-and-Stick Floor Tile",
+    "handle": "how-to-install-peel-and-stick-floor-tile",
+    "summary": "Install peel-and-stick vinyl floor tile: prep a clean, smooth subfloor, find the center, lay the tiles from the middle out, cut the edges and roll it.",
+    "tags": [
+      "Beginner",
+      "Flooring",
+      "Vinyl",
+      "Weekend project"
+    ],
+    "body": "<p class=\"guide-intro\">Peel-and-stick vinyl tile is one of the cheapest and fastest ways to put a new floor in a laundry room, bathroom or basement. Success depends almost entirely on the subfloor: clean, dry, flat and smooth. This guide covers prep, layout and installation.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> if you're covering old vinyl or tile in a pre-1980 home, don't sand or scrape it until it's tested for asbestos. Wear knee pads, and keep utility knife cuts moving away from your body.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Prepare the subfloor</h3><p>Remove the old floor covering if it's loose or cushioned. The subfloor must be clean, dry and smooth: fill gaps, holes and seams with floor patch, sand ridges flat, and vacuum thoroughly. Apply the primer the tile maker recommends, especially on plywood or porous concrete.</p><p><strong>Done right:</strong> the floor is flat, smooth, clean and primed.</p></li>\n<li><h3>Let the tiles acclimate</h3><p>Leave the boxes open in the room for at least 24 hours at normal room temperature. Mix tiles from several boxes as you go so any color differences blend.</p><p><strong>Done right:</strong> the tiles are at room temperature before you start.</p></li>\n<li><h3>Find the center and snap lines</h3><p>Measure the midpoint of each wall and snap two chalk lines across the room that cross in the center at a right angle. Dry-lay a row of tiles along each line to see the edge cuts. If a row at the wall would be thinner than half a tile, shift the line half a tile.</p><p><strong>Done right:</strong> two square reference lines cross near the center and the edge tiles are at least half a tile wide.</p></li>\n<li><h3>Lay the field tiles</h3><p>Start at the center. Peel the backing, line up the tile's edge with the chalk lines, and press it down from the center outward. Work in a pyramid pattern out from the center, butting each tile tight against its neighbors. Check the arrows on the back so every tile faces the same way.</p><p><strong>Done right:</strong> the tiles are tight together, aligned and pressed flat.</p></li>\n<li><h3>Cut the edge tiles</h3><p>To cut a tile for the edge, lay it exactly on top of the last full tile, lay another tile on top pushed against the wall, and score along its edge with a utility knife and straightedge. Snap the tile on the score line. Leave a 1/8-in gap at the wall, which the baseboard will cover.</p><p><strong>Done right:</strong> the edge tiles fit with a small, even gap at the walls.</p></li>\n<li><h3>Roll the floor</h3><p>Roll the whole floor with a floor roller, in both directions, pressing hard on the seams. This bonds the adhesive. Keep heavy furniture off it for 24 hours.</p><p><strong>Done right:</strong> every tile is firmly stuck with no lifted corners.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a flooring pro if:</strong> the subfloor is soft, uneven by more than about 3/16 in over 10 ft, or damp (common on basement concrete), or you're covering old flooring that may contain asbestos.</p></aside>\n<h2>FAQ</h2>\n<h3>Can you put peel-and-stick tile over existing vinyl or tile?</h3><p>Over smooth, well-bonded vinyl, yes, after cleaning and priming. Over ceramic tile, fill the grout lines first so they don&#x27;t show through.</p>\n<h3>Why are my peel-and-stick tiles lifting?</h3><p>Usually a dusty or unprimed subfloor, tiles installed cold, or tiles not rolled. Clean and prime the floor, and roll every tile firmly.</p>\n<h3>Is peel-and-stick tile waterproof?</h3><p>The tiles resist water, but water can get between the seams. Use it where spills are wiped up, and choose sealed or grouted vinyl for wet areas.</p>\n<h3>How long does peel-and-stick flooring last?</h3><p>Several years in low-traffic rooms when the subfloor is well prepared. Thicker, commercial-grade tiles last longer.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "4–8 hours"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$1–$3 per sq ft"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Tape measure\", \"Chalk line\", \"Utility knife with extra blades\", \"Straightedge or carpenter's square\", \"Floor roller (or rolling pin)\", \"Knee pads\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Peel-and-stick vinyl tiles (plus 10% extra)\", \"Floor leveling compound or patch\", \"Primer recommended by the tile maker\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=lMiMkotJb3Y"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Make the subfloor clean, dry, smooth and primed, and let the tiles sit in the room for 24 hours. Snap two square chalk lines through the center, lay tiles from the center out, cut edge tiles with a 1/8-in gap at the walls, and roll the whole floor firmly in both directions."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Install peel-and-stick vinyl floor tile: prep a clean, smooth subfloor, find the center, lay the tiles from the middle out, cut the edges and roll it."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-install-peel-and-stick-floor-tile-hero"
+}

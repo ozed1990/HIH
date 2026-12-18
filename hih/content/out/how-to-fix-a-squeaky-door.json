@@ -1,0 +1,72 @@
+{
+  "blog_handle": "doors-windows",
+  "blog_title": "Doors & Windows",
+  "article": {
+    "title": "How to Fix a Squeaky Door Hinge (for Good)",
+    "handle": "how-to-fix-a-squeaky-door",
+    "summary": "Stop a squeaky door: find the noisy hinge, pull the pin, clean off rust, grease it with white lithium or silicone, and tighten loose hinge screws.",
+    "tags": [
+      "Beginner",
+      "Doors & Windows",
+      "Repair",
+      "Under 30 minutes"
+    ],
+    "body": "<p class=\"guide-intro\">A squeaky door is almost always a dry or rusty hinge pin. A quick spray works for a few days, but the fix that lasts is pulling each pin, cleaning it and greasing it. It takes about 15 minutes per door.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> remove and grease one hinge pin at a time so the door stays hung. Wear safety glasses when tapping pins out.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Find the squeaky hinge</h3><p>Swing the door slowly and listen at each hinge. Often only one is dry, usually the top one, which carries the most load.</p><p><strong>Done right:</strong> you know which hinge or hinges squeak.</p></li>\n<li><h3>Pull the hinge pin</h3><p>Close the door so its weight sits on the other hinges. Place a nail set or a large nail under the pin's head from below and tap upward with a hammer until you can pull the pin out.</p><p><strong>Done right:</strong> the pin is out and the door is still held by the other hinges.</p></li>\n<li><h3>Clean the pin and knuckles</h3><p>Rub rust and old grime off the pin with fine steel wool, and wipe it clean. Wipe out the inside of the hinge knuckles with a rag wrapped around a thin screwdriver.</p><p><strong>Done right:</strong> the pin is smooth and shiny.</p></li>\n<li><h3>Grease and reinsert</h3><p>Coat the pin with a thin layer of white lithium grease or silicone lubricant, slide it back into the hinge, and tap it down until the head seats. Avoid cooking oils: they turn sticky and attract dust.</p><p><strong>Done right:</strong> the pin is fully seated and you've wiped off any grease that squeezed out.</p></li>\n<li><h3>Work the door and repeat</h3><p>Swing the door back and forth 10 times to spread the grease. Repeat the process on any other hinge that still squeaks.</p><p><strong>Done right:</strong> the door opens and closes silently.</p></li>\n<li><h3>Tighten loose hinge screws</h3><p>A loose hinge lets the door sag and rub, which can sound like a squeak. Tighten every hinge screw. If a screw just spins, replace it with a 3-in screw that reaches the framing behind the jamb.</p><p><strong>Done right:</strong> every hinge screw is tight and the door doesn't rub the frame.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a handyman or carpenter if:</strong> the hinges are bent, the door rubs or won't latch even with tight hinges, or the jamb is split around the hinge screws.</p></aside>\n<h2>FAQ</h2>\n<h3>What is the best lubricant for squeaky door hinges?</h3><p>White lithium grease or a silicone lubricant. They last longer than a quick spray of penetrating oil and don&#x27;t turn sticky like cooking oils.</p>\n<h3>Why does my door squeak again after I sprayed the hinge?</h3><p>A spray doesn&#x27;t reach the full length of the pin and thin oils evaporate. Pull the pin, clean it and coat it with grease for a fix that lasts.</p>\n<h3>Can I fix a squeaky door without removing the hinge pin?</h3><p>You can raise the pin halfway and grease the part you can reach, but removing it fully lets you clean off rust and coat the whole pin.</p>\n<h3>Is WD-40 good for squeaky hinges?</h3><p>It can quiet a hinge for a short time, but it&#x27;s mostly a cleaner and water displacer. Follow it with white lithium or silicone lubricant.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "15–30 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$10"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Hammer\", \"Nail set or large nail\", \"Screwdriver\", \"Fine steel wool\", \"Rag\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"White lithium grease or silicone lubricant\", \"Paper towels\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=K5iHe2mql_s"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Find the squeaky hinge, close the door and tap the hinge pin up and out with a nail set and hammer. Clean rust off the pin with fine steel wool, coat it with white lithium grease or silicone lubricant, tap it back in and swing the door 10 times. Tighten any loose hinge screws."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Stop a squeaky door: find the noisy hinge, pull the pin, clean off rust, grease it with white lithium or silicone, and tighten loose hinge screws."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-fix-a-squeaky-door-hero"
+}

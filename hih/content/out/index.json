@@ -691,5 +691,47 @@
     "title": "How to Install a Ceiling Fan (Replacing a Light)",
     "figures": 0,
     "steps": 6
+  },
+  {
+    "handle": "how-to-fix-a-squeaky-door",
+    "blog": "doors-windows",
+    "title": "How to Fix a Squeaky Door Hinge (for Good)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "door-wont-latch",
+    "blog": "doors-windows",
+    "title": "Door Won't Latch? How to Fix It",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-install-window-insulation-film",
+    "blog": "doors-windows",
+    "title": "How to Install Window Insulation Film (Shrink Kit)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-fix-scratches-in-hardwood-floors",
+    "blog": "flooring",
+    "title": "How to Fix Scratches in Hardwood Floors",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-remove-carpet",
+    "blog": "flooring",
+    "title": "How to Remove Carpet and Padding (DIY)",
+    "figures": 0,
+    "steps": 6
+  },
+  {
+    "handle": "how-to-install-peel-and-stick-floor-tile",
+    "blog": "flooring",
+    "title": "How to Install Peel-and-Stick Floor Tile",
+    "figures": 0,
+    "steps": 6
   }
 ]

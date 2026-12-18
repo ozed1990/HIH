@@ -1,0 +1,72 @@
+{
+  "blog_handle": "doors-windows",
+  "blog_title": "Doors & Windows",
+  "article": {
+    "title": "Door Won't Latch? How to Fix It",
+    "handle": "door-wont-latch",
+    "summary": "Fix a door that won't latch: tighten the hinges, find where the latch hits, adjust or file the strike plate, and shim a sagging door so it closes.",
+    "tags": [
+      "Beginner",
+      "Doors & Windows",
+      "Repair",
+      "Under 1 hour"
+    ],
+    "body": "<p class=\"guide-intro\">A door won't latch when the latch bolt and the hole in the strike plate don't line up. Usually the door has sagged on loose hinges, or the house has shifted a little. Fix the hinges first, then adjust the strike.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> wear safety glasses when filing metal or chiseling, and keep fingers clear of the hinge side when you close the door to test it.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Tighten the hinge screws</h3><p>Open the door and tighten every hinge screw on both the door and the jamb. If a screw spins in a stripped hole, replace one screw in the top hinge with a 3-in wood screw that reaches the framing. This often lifts the door back into place.</p><p><strong>Done right:</strong> all hinge screws are tight and the door no longer drops when you lift the handle side.</p></li>\n<li><h3>Find where the latch hits</h3><p>Rub pencil lead or lipstick on the end of the latch bolt, then close the door gently so the latch touches the strike plate. The mark shows whether the latch hits above, below or beside the strike opening.</p><p><strong>Done right:</strong> you can see exactly where the latch meets the strike.</p></li>\n<li><h3>Adjust a slightly misaligned strike</h3><p>If the latch misses by 1/8 in or less, remove the strike plate and file the edge of its opening toward the mark with a metal file. Put it back and test.</p><p><strong>Done right:</strong> the latch slides into the opening and the door holds closed.</p></li>\n<li><h3>Move the strike plate</h3><p>If the latch misses by more than 1/8 in, unscrew the strike, extend the jamb mortise with a chisel in the direction you need, and fill the old screw holes with glued toothpicks or wood filler. Screw the strike back in its new position.</p><p><strong>Done right:</strong> the strike is lined up with the latch and screwed firmly into solid wood.</p></li>\n<li><h3>Check the latch depth</h3><p>If the latch lines up but doesn't reach far enough into the strike, the gap between the door and jamb may be too wide, or weatherstripping may push the door back. Shim the strike plate out with thin cardboard behind it, or adjust the weatherstrip.</p><p><strong>Done right:</strong> the latch catches with a soft click, and the door doesn't rattle when closed.</p></li>\n<li><h3>Test the door</h3><p>Close the door 10 times, gently and normally. It should latch every time without pushing or lifting the handle.</p><p><strong>Done right:</strong> the door latches every time.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Call a carpenter if:</strong> the frame is out of square, the door is warped, there are large gaps at the top or side, or several doors in the house stopped latching at once (which can be a sign of foundation movement worth having inspected).</p></aside>\n<h2>FAQ</h2>\n<h3>Why won&#x27;t my door latch all of a sudden?</h3><p>Usually loose hinge screws that let the door sag, or seasonal swelling and shifting that moves the latch away from the strike opening.</p>\n<h3>How do I know if my strike plate is out of alignment?</h3><p>Mark the end of the latch with pencil or lipstick and close the door. The mark on the strike plate shows where the latch hits.</p>\n<h3>Can I fix a door that won&#x27;t latch without removing it?</h3><p>Yes. Tightening the hinges and adjusting or filing the strike plate are done with the door hanging.</p>\n<h3>Why does my door latch in summer but not in winter?</h3><p>Wood swells and shrinks with humidity, and houses move slightly with the seasons. A small strike adjustment usually fixes it.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "20–60 minutes"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$0–$15"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Screwdriver\", \"Drill/driver\", \"Pencil or lipstick\", \"Metal file\", \"Chisel\", \"Utility knife\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"3-in wood screws\", \"Cardboard shims (if needed)\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=UH3EtCdW5tU"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Tighten the hinge screws first, using a 3-in screw in the top hinge if the door sags. Mark the latch with pencil or lipstick and close the door to see where it hits. File the strike opening if it's off by 1/8 in or less; move the strike plate if it's off by more."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Fix a door that won't latch: tighten the hinges, find where the latch hits, adjust or file the strike plate, and shim a sagging door so it closes."
+    }
+  ],
+  "media": [],
+  "hero_slot": "door-wont-latch-hero"
+}

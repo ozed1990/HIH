@@ -1,0 +1,72 @@
+{
+  "blog_handle": "doors-windows",
+  "blog_title": "Doors & Windows",
+  "article": {
+    "title": "How to Install Window Insulation Film (Shrink Kit)",
+    "handle": "how-to-install-window-insulation-film",
+    "summary": "Cut winter drafts with a window insulation film kit: clean the frame, apply the tape, hang the film and shrink it tight with a hair dryer.",
+    "tags": [
+      "Beginner",
+      "Doors & Windows",
+      "Seasonal",
+      "Energy saving"
+    ],
+    "body": "<p class=\"guide-intro\">Window insulation film is a clear plastic sheet that you tape around the window trim and shrink tight with a hair dryer. It creates a pocket of still air that blocks drafts and cold glass. It's a cheap, removable fix for older single-pane or drafty windows, and it's nearly invisible when done well.</p>\n<aside class=\"callout callout--safety\"><p><strong>Safety:</strong> keep the hair dryer moving and a few inches from the film so it doesn't melt or scorch the trim. Don't cover windows you may need as an emergency exit, such as in a bedroom, unless you can still open them quickly.</p></aside>\n<h2>Steps</h2>\n<ol class=\"guide-steps\">\n<li><h3>Measure and cut the film</h3><p>Measure the window trim (the casing around the window) where the tape will go. Cut a piece of film 1 to 2 in larger on every side than the area inside the tape.</p><p><strong>Done right:</strong> the film covers the whole window with an inch or two to spare all around.</p></li>\n<li><h3>Clean the trim</h3><p>Wipe the trim with rubbing alcohol on a clean rag where the tape will go, and let it dry. Tape won't stick to dust, grease or damp wood, and the kit works best indoors above about 50°F.</p><p><strong>Done right:</strong> the trim is clean and dry.</p></li>\n<li><h3>Apply the double-sided tape</h3><p>Run the double-sided tape around the face of the trim in one continuous rectangle, pressing it down firmly. Leave the paper backing on for now. Overlap the corners so there are no gaps.</p><p><strong>Done right:</strong> the tape forms a closed rectangle with no gaps at the corners.</p></li>\n<li><h3>Hang the film</h3><p>Peel the backing off the top strip of tape and press the film onto it, leaving a little slack. Then peel the sides and bottom and press the film on, smoothing out large wrinkles as you go. It doesn't need to be tight yet.</p><p><strong>Done right:</strong> the film is stuck all the way around with no openings.</p></li>\n<li><h3>Shrink the film with a hair dryer</h3><p>Set the hair dryer on high and hold it a few inches from the film. Start at the corners and work toward the middle, moving constantly. The film tightens and the wrinkles disappear in seconds.</p><p><strong>Done right:</strong> the film is drum-tight and clear, with no wrinkles.</p></li>\n<li><h3>Trim the excess</h3><p>Cut off the extra film just outside the tape with sharp scissors or a utility knife. In spring, peel the film and tape off slowly, pulling back along the trim to avoid lifting paint.</p><p><strong>Done right:</strong> the edges are neat and the film is nearly invisible.</p></li>\n</ol>\n<aside class=\"callout callout--pro\"><p><strong>Consider repairs or replacement if:</strong> the window frames are rotting, glass is cracked, or condensation forms between the panes of double-pane glass (a failed seal). Film helps drafty windows but won't fix damaged ones.</p></aside>\n<h2>FAQ</h2>\n<h3>Does window insulation film really work?</h3><p>Yes, for drafty or single-pane windows. It traps still air in front of the glass, which cuts drafts and makes the room feel warmer near the window.</p>\n<h3>Can you open a window with insulation film on it?</h3><p>No. The film seals over the whole window. Leave at least one window per room that you can open, especially bedrooms.</p>\n<h3>Will window film damage paint when I remove it?</h3><p>It can lift loose or fresh paint. Peel the tape slowly and back along the trim, or test a small area first.</p>\n<h3>Should the film go inside or outside the window?</h3><p>Indoor kits go on the inside trim. The air pocket between the film and the glass is what insulates.</p>",
+    "isPublished": false,
+    "author": {
+      "name": "Mike Carter"
+    }
+  },
+  "metafields": [
+    {
+      "namespace": "guide",
+      "key": "difficulty",
+      "type": "single_line_text_field",
+      "value": "Beginner"
+    },
+    {
+      "namespace": "guide",
+      "key": "time_required",
+      "type": "single_line_text_field",
+      "value": "20–30 minutes per window"
+    },
+    {
+      "namespace": "guide",
+      "key": "cost_range",
+      "type": "single_line_text_field",
+      "value": "$5–$15 per window"
+    },
+    {
+      "namespace": "guide",
+      "key": "tools",
+      "type": "list.single_line_text_field",
+      "value": "[\"Hair dryer\", \"Scissors\", \"Tape measure\", \"Clean rags\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "materials",
+      "type": "list.single_line_text_field",
+      "value": "[\"Window insulation film kit (film and double-sided tape)\", \"Rubbing alcohol\"]"
+    },
+    {
+      "namespace": "guide",
+      "key": "video_url",
+      "type": "url",
+      "value": "https://www.youtube.com/watch?v=2LWf8lnRcZw"
+    },
+    {
+      "namespace": "guide",
+      "key": "quick_answer",
+      "type": "multi_line_text_field",
+      "value": "Clean the window trim with rubbing alcohol, run the kit's double-sided tape around it, and press the film onto the tape with 1 to 2 in to spare on each side. Shrink the film tight with a hair dryer, working from the corners, then trim the excess. It blocks drafts all winter."
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Cut winter drafts with a window insulation film kit: clean the frame, apply the tape, hang the film and shrink it tight with a hair dryer."
+    }
+  ],
+  "media": [],
+  "hero_slot": "how-to-install-window-insulation-film-hero"
+}

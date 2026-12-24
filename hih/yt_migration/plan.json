@@ -112,7 +112,7 @@
    "diy plumbing"
   ],
   "publishAt": "2026-12-26T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "JEBairEaJB4",
@@ -175,7 +175,7 @@
    "diy plumbing"
   ],
   "publishAt": "2026-12-27T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "R0dpQNC960s",
@@ -234,7 +234,7 @@
    "diy plumbing"
   ],
   "publishAt": "2026-12-28T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "q7O29DLxFB8",
@@ -301,7 +301,7 @@
    "diy plumbing"
   ],
   "publishAt": "2026-12-29T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "B7cDoHyXw7c",
@@ -364,7 +364,7 @@
    "kitchen repair"
   ],
   "publishAt": "2026-12-30T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "c6vRqarrYwE",
@@ -424,7 +424,7 @@
    "home improvement hub"
   ],
   "publishAt": "2026-12-31T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "qj6D225HAgI",
@@ -496,7 +496,7 @@
    "storage"
   ],
   "publishAt": "2027-01-01T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "K1MQbFuZ0C4",
@@ -565,7 +565,7 @@
    "diy plumbing"
   ],
   "publishAt": "2027-01-02T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "oI8dzLMOIm8",
@@ -636,7 +636,7 @@
    "diy plumbing"
   ],
   "publishAt": "2027-01-03T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "zq4bhwjf9Lw",
@@ -705,7 +705,7 @@
    "diy plumbing"
   ],
   "publishAt": "2027-01-04T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "kzdfdXdDgzk",
@@ -769,7 +769,7 @@
    "kitchen repair"
   ],
   "publishAt": "2027-01-05T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "uzjL6eedWK4",
@@ -845,7 +845,7 @@
    "painting"
   ],
   "publishAt": "2027-01-06T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "KGwhdzqVySs",
@@ -912,7 +912,7 @@
    "diy plumbing"
   ],
   "publishAt": "2027-01-07T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "pWpUFx3soec",
@@ -984,7 +984,7 @@
    "diy electrical"
   ],
   "publishAt": "2027-01-08T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "KzuhbdUJTJo",
@@ -1046,7 +1046,7 @@
    "bathroom repair"
   ],
   "publishAt": "2027-01-09T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "K7pR-9o8_D8",
@@ -1111,7 +1111,7 @@
    "flooring"
   ],
   "publishAt": "2027-01-10T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "C4soDwau2us",
@@ -1628,7 +1628,7 @@
    "flooring diy"
   ],
   "publishAt": "2027-01-18T23:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "aJl_WwXVcS4",
@@ -1668,7 +1668,7 @@
    "home improvement hub"
   ],
   "publishAt": "2027-01-19T17:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "1M9PLTBz1wI",
@@ -1689,7 +1689,7 @@
    "weatherproofing"
   ],
   "publishAt": "2027-01-19T23:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  },
  {
   "videoId": "Hx5n9svI2zg",
@@ -1710,6 +1710,6 @@
    "home maintenance"
   ],
   "publishAt": "2027-01-20T14:00:00Z",
-  "status": "pending"
+  "status": "scheduled"
  }
 ]
